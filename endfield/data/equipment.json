@@ -1,0 +1,7859 @@
+[
+  {
+    "id": "0a08a17d3c5c00c5d313808907be140b",
+    "name": {
+      "zh-cn": "M.I.警用护甲·壹型",
+      "en-us": "MI Security Armor T1",
+      "ja-jp": "M.I.警備防具Ⅰ",
+      "ko-kr": "M. I. 경찰용 방어구 · I",
+      "zh-tw": "M. I.警用護甲·I",
+      "ru-ru": "Броня охраны «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0a08a17d3c5c00c5d313808907be140b.png"
+    }
+  },
+  {
+    "id": "0ab15a146e377643a61600072e3ae7c7",
+    "name": {
+      "zh-cn": "巡行信使手电",
+      "en-us": "Roving MSGR Flashlight",
+      "ja-jp": "遍歴トランスポーターライト",
+      "ko-kr": "순행 전달자 손전등",
+      "zh-tw": "巡行信使手電筒",
+      "ru-ru": "Фонарик гонца-странника"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0ab15a146e377643a61600072e3ae7c7.png"
+    }
+  },
+  {
+    "id": "00e148a7873459716364066fa30a867c",
+    "name": {
+      "zh-cn": "集成化重甲片",
+      "en-us": "AIC Heavy Plate",
+      "ja-jp": "集成重量防護板",
+      "ko-kr": "통합형 중갑판",
+      "zh-tw": "整合化重甲片",
+      "ru-ru": "Тяжелая пластина АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/00e148a7873459716364066fa30a867c.png"
+    }
+  },
+  {
+    "id": "0eca3ff07d897527df88822c270c05cd",
+    "name": {
+      "zh-cn": "拓荒护服",
+      "en-us": "Frontiers Protection Suit",
+      "ja-jp": "パイオニア防護服",
+      "ko-kr": "개척자 방호복",
+      "zh-tw": "拓荒護服",
+      "ru-ru": "Защитный костюм «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0eca3ff07d897527df88822c270c05cd.png"
+    }
+  },
+  {
+    "id": "0f0a4bb86cae92abc287b586dbe1aa12",
+    "name": {
+      "zh-cn": "阿伯莉重甲·壹型",
+      "en-us": "Aburrey Heavy Armor T1",
+      "ja-jp": "アブリー重防具Ⅰ",
+      "ko-kr": "아부레이 중갑 · I",
+      "zh-tw": "阿伯莉重甲·I",
+      "ru-ru": "Тяжелая броня «Эберрей» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0f0a4bb86cae92abc287b586dbe1aa12.png"
+    }
+  },
+  {
+    "id": "0f727f9a3127ccc8ddb204c55dc8ce9b",
+    "name": {
+      "zh-cn": "拓荒增量供氧栓",
+      "en-us": "Frontiers Extra O2 Tube",
+      "ja-jp": "パイオニアガス供給強化装置",
+      "ko-kr": "개척자 증량 산소 공급 장치",
+      "zh-tw": "拓荒增量供氧栓",
+      "ru-ru": "Улучшенная кислородная трубка «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0f727f9a3127ccc8ddb204c55dc8ce9b.png"
+    }
+  },
+  {
+    "id": "0f37802e7cbd47bed23d4ac12343cfdb",
+    "name": {
+      "zh-cn": "生物辅助接驳器",
+      "en-us": "LYNX Connector",
+      "ja-jp": "生物補助コンタクタ",
+      "ko-kr": "생체 보조 접속기",
+      "zh-tw": "生物輔助接駁器",
+      "ru-ru": "Коннектор «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0f37802e7cbd47bed23d4ac12343cfdb.png"
+    }
+  },
+  {
+    "id": "0fd0f9420712d03e42c4cdf3442837a3",
+    "name": {
+      "zh-cn": "50式应龙雷达·贰型",
+      "en-us": "Type 50 Yinglung Radar T2",
+      "ja-jp": "50式応龍レーダーⅡ",
+      "ko-kr": "응룡 50식 탐지기 · II",
+      "zh-tw": "50式應龍雷達·II",
+      "ru-ru": "Радар «Инлун-50» К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0fd0f9420712d03e42c4cdf3442837a3.png"
+    }
+  },
+  {
+    "id": "1ac11cdcf14ea667c3fbaa6177b9166e",
+    "name": {
+      "zh-cn": "拓荒护甲",
+      "en-us": "Frontiers Armor",
+      "ja-jp": "パイオニア防具",
+      "ko-kr": "개척자 방어구",
+      "zh-tw": "拓荒護甲",
+      "ru-ru": "Броня «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1ac11cdcf14ea667c3fbaa6177b9166e.png"
+    }
+  },
+  {
+    "id": "1b9a9bd476ac80c498fe1f4a94565be5",
+    "name": {
+      "zh-cn": "旧锋手甲·壹型",
+      "en-us": "Grizzled Edge Gauntlets T1",
+      "ja-jp": "旧鋒ガントレットⅠ",
+      "ko-kr": "고검의 잔향 금속 장갑 · I",
+      "zh-tw": "舊鋒手甲·I",
+      "ru-ru": "Рукавицы «Потертое лезвие» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1b9a9bd476ac80c498fe1f4a94565be5.png"
+    }
+  },
+  {
+    "id": "1c2d36fa18bcf2284ffa9619a2c13738",
+    "name": {
+      "zh-cn": "轻超域稳定盘·壹型",
+      "en-us": "Æthertech Stabilizer T1",
+      "ja-jp": "軽量超域安定器Ⅰ",
+      "ko-kr": "경량 초자연 안정판 · I",
+      "zh-tw": "輕超域穩定器·I",
+      "ru-ru": "Стабилизатор «Эфиртех» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1c2d36fa18bcf2284ffa9619a2c13738.png"
+    }
+  },
+  {
+    "id": "1cb15746b8621cbd1d4a2580d703da83",
+    "name": {
+      "zh-cn": "矿场手甲·壹型",
+      "en-us": "Miner Gauntlets T1",
+      "ja-jp": "鉱山ガントレットⅠ",
+      "ko-kr": "광산 금속 장갑 · I",
+      "zh-tw": "礦場手甲·I",
+      "ru-ru": "Рукавицы шахтера К1"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1cb15746b8621cbd1d4a2580d703da83.png"
+    }
+  },
+  {
+    "id": "1cca76147ab142b0da96c089a925fe17",
+    "name": {
+      "zh-cn": "脉冲式轻护手",
+      "en-us": "Pulser Labs Light Gauntlets",
+      "ja-jp": "パルス式プロテクター",
+      "ko-kr": "펄스식 경량 보호 장갑",
+      "zh-tw": "脈衝式輕護手",
+      "ru-ru": "Легкие рукавицы «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1cca76147ab142b0da96c089a925fe17.png"
+    }
+  },
+  {
+    "id": "1e015ce8c84829cf53309912ee01b074",
+    "name": {
+      "zh-cn": "脉冲式手套",
+      "en-us": "Pulser Labs Gloves",
+      "ja-jp": "パルス式グローブ",
+      "ko-kr": "펄스식 장갑",
+      "zh-tw": "脈衝式手套",
+      "ru-ru": "Перчатки «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1e015ce8c84829cf53309912ee01b074.png"
+    }
+  },
+  {
+    "id": "1f4dfafc90f35b0e2d96d51089bc936d",
+    "name": {
+      "zh-cn": "长息蓄电核",
+      "en-us": "Eternal Xiranite Power Core",
+      "ja-jp": "流転蓄電装置",
+      "ko-kr": "식양의 숨결 충전 코어",
+      "zh-tw": "長息蓄電核",
+      "ru-ru": "Энергетическое ядро «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1f4dfafc90f35b0e2d96d51089bc936d.png"
+    }
+  },
+  {
+    "id": "1fc492a189b2f7236858d937cbf4bad4",
+    "name": {
+      "zh-cn": "长息加固板",
+      "en-us": "Eternal Xiranite Bracing Slab",
+      "ja-jp": "流転補強板",
+      "ko-kr": "식양의 숨결 강화판",
+      "zh-tw": "長息加固板",
+      "ru-ru": "Крепежная пластина «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1fc492a189b2f7236858d937cbf4bad4.png"
+    }
+  },
+  {
+    "id": "2ae4614d34602abecd642324daf5d3d2",
+    "name": {
+      "zh-cn": "碾骨披巾·壹型",
+      "en-us": "Bonekrusha Poncho T1",
+      "ja-jp": "骨砕のマントⅠ",
+      "ko-kr": "본 크러셔 머플러 · I",
+      "zh-tw": "碾骨披巾·I",
+      "ru-ru": "Костоломское пончо К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2ae4614d34602abecd642324daf5d3d2.png"
+    }
+  },
+  {
+    "id": "2b2ee6765e67791fd1f9c52a0093605d",
+    "name": {
+      "zh-cn": "动火用电力匣",
+      "en-us": "Hot Work Power Cartridge",
+      "ja-jp": "火山用モバイルバッテリー",
+      "ko-kr": "열 작업용 전력 상자",
+      "zh-tw": "動火用電力匣",
+      "ru-ru": "Картридж энергии «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2b2ee6765e67791fd1f9c52a0093605d.png"
+    }
+  },
+  {
+    "id": "2bd1028aa61845ac543dddf5c21e7676",
+    "name": {
+      "zh-cn": "蚀电防护扳手·壹型",
+      "en-us": "Mordvolt Resistant Wrench T1",
+      "ja-jp": "蝕電防護スパナⅠ",
+      "ko-kr": "침식 방호 스패너 · I",
+      "zh-tw": "蝕電防護扳手·I",
+      "ru-ru": "Резистентный ключ «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2bd1028aa61845ac543dddf5c21e7676.png"
+    }
+  },
+  {
+    "id": "2bfbbff56cb670a7c096be5b1f9b4ab7",
+    "name": {
+      "zh-cn": "轻超域护板",
+      "en-us": "Æthertech Plating",
+      "ja-jp": "軽量超域プレート",
+      "ko-kr": "경량 초자연 보호판",
+      "zh-tw": "輕超域護板",
+      "ru-ru": "Латы «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2bfbbff56cb670a7c096be5b1f9b4ab7.png"
+    }
+  },
+  {
+    "id": "2c8fe71fdd6e021da0c78efb544c1280",
+    "name": {
+      "zh-cn": "重装信使陀螺",
+      "en-us": "Armored MSGR Gyro",
+      "ja-jp": "重装トランスポーターのスピナー",
+      "ko-kr": "중장갑 전달자 팽이",
+      "zh-tw": "重裝信使陀螺",
+      "ru-ru": "Спиннер гонца-воина"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2c8fe71fdd6e021da0c78efb544c1280.png"
+    }
+  },
+  {
+    "id": "2d3c3287e2f91d8997c1d355889d2d7b",
+    "name": {
+      "zh-cn": "旧锋刺刃·壹型",
+      "en-us": "Grizzled Edge Push Knife T1",
+      "ja-jp": "旧鋒ナイフⅠ",
+      "ko-kr": "고검의 잔향 단검 · I",
+      "zh-tw": "舊鋒刺刃·I",
+      "ru-ru": "Тычковый нож «Потертое лезвие» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2d3c3287e2f91d8997c1d355889d2d7b.png"
+    }
+  },
+  {
+    "id": "2d266f51fee67ff0a5a2258f49d1fdfc",
+    "name": {
+      "zh-cn": "蚀电防护扳手",
+      "en-us": "Mordvolt Resistant Wrench",
+      "ja-jp": "蝕電防護スパナ",
+      "ko-kr": "침식 방호 스패너",
+      "zh-tw": "蝕電防護扳手",
+      "ru-ru": "Резистентный ключ «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2d266f51fee67ff0a5a2258f49d1fdfc.png"
+    }
+  },
+  {
+    "id": "2e301e141f2b0e47d7368cd85a5145b2",
+    "name": {
+      "zh-cn": "涉渊重钢甲",
+      "en-us": "Rift Trekker HVY Plate",
+      "ja-jp": "渡淵鋼製重防具",
+      "ko-kr": "심연을 건너는 자 중형 강철 방어구",
+      "zh-tw": "涉淵重鋼甲",
+      "ru-ru": "Тяжелая пластина «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2e301e141f2b0e47d7368cd85a5145b2.png"
+    }
+  },
+  {
+    "id": "2ecebae3322777901538293b338939c7",
+    "name": {
+      "zh-cn": "M.I.警用罩衣·壹型",
+      "en-us": "MI Security Overalls T1",
+      "ja-jp": "M.I.警備マントⅠ",
+      "ko-kr": "M. I. 경찰용 망토 · I",
+      "zh-tw": "M. I.警用罩衣·I",
+      "ru-ru": "Комбинезон охраны «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2ecebae3322777901538293b338939c7.png"
+    }
+  },
+  {
+    "id": "2f0904611bea8be479f57a8b4669b633",
+    "name": {
+      "zh-cn": "脉冲式轻甲",
+      "en-us": "Pulser Labs Light Armor",
+      "ja-jp": "パルス式軽防具",
+      "ko-kr": "펄스식 경갑",
+      "zh-tw": "脈衝式輕甲",
+      "ru-ru": "Легкая броня «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2f0904611bea8be479f57a8b4669b633.png"
+    }
+  },
+  {
+    "id": "2f91768233f67b2f827e565d733e4009",
+    "name": {
+      "zh-cn": "阿伯莉重甲",
+      "en-us": "Aburrey Heavy Armor",
+      "ja-jp": "アブリー重防具",
+      "ko-kr": "아부레이 중갑",
+      "zh-tw": "阿伯莉重甲",
+      "ru-ru": "Тяжелая броня «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2f91768233f67b2f827e565d733e4009.png"
+    }
+  },
+  {
+    "id": "2fb45a20db01cb6d32b5746c2ff2fffa",
+    "name": {
+      "zh-cn": "生物辅助胸甲·壹型",
+      "en-us": "LYNX Cuirass T1",
+      "ja-jp": "生物補助ベストⅠ",
+      "ko-kr": "생체 보조 흉갑 · I",
+      "zh-tw": "生物輔助胸甲·I",
+      "ru-ru": "Бронежилет «Рысь» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2fb45a20db01cb6d32b5746c2ff2fffa.png"
+    }
+  },
+  {
+    "id": "3a31a3bedcb9b1a01f37ddff27cb4bae",
+    "name": {
+      "zh-cn": "蚀电屏蔽扳手·贰型",
+      "en-us": "Mordvolt Insulation Wrench T2",
+      "ja-jp": "蝕電遮断スパナⅡ",
+      "ko-kr": "침식 차단 스패너 · II",
+      "zh-tw": "蝕電絕緣扳手·II",
+      "ru-ru": "Изолированный ключ «Мортвольт» К2"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3a31a3bedcb9b1a01f37ddff27cb4bae.png"
+    }
+  },
+  {
+    "id": "3ace6c77c5d1cc97a7bc1926f26ffcac",
+    "name": {
+      "zh-cn": "天灾防护重甲",
+      "en-us": "Catastrophe Heavy Armor",
+      "ja-jp": "天災防護重防具",
+      "ko-kr": "재앙 방호 중갑",
+      "zh-tw": "天災防護重甲",
+      "ru-ru": "Тяжелая броня «Катастрофа»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3ace6c77c5d1cc97a7bc1926f26ffcac.png"
+    }
+  },
+  {
+    "id": "3b7f246c24ccca2d60d58a2103368852",
+    "name": {
+      "zh-cn": "简易护甲",
+      "en-us": "Basic Armor",
+      "ja-jp": "簡易防具",
+      "ko-kr": "간편 방어구",
+      "zh-tw": "簡易護甲",
+      "ru-ru": "Базовая броня"
+    },
+    "rarity": "equip_rarity_1",
+    "level": "equip_level_10",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3b7f246c24ccca2d60d58a2103368852.png"
+    }
+  },
+  {
+    "id": "3d35f907ff511a5c0c165b379d30a2c5",
+    "name": {
+      "zh-cn": "矿场防护服",
+      "en-us": "Miner Overalls",
+      "ja-jp": "鉱山防護服",
+      "ko-kr": "광산 방호복",
+      "zh-tw": "礦場防護服",
+      "ru-ru": "Комбинезон шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3d35f907ff511a5c0c165b379d30a2c5.png"
+    }
+  },
+  {
+    "id": "3d532a7b2190ee17b4ef42f1ed848bde",
+    "name": {
+      "zh-cn": "长息裹手",
+      "en-us": "Eternal Xiranite Wraps",
+      "ja-jp": "流転ハンドガード",
+      "ko-kr": "식양의 숨결 보호대",
+      "zh-tw": "長息裹手",
+      "ru-ru": "Обмотки «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3d532a7b2190ee17b4ef42f1ed848bde.png"
+    }
+  },
+  {
+    "id": "3da1ae4293dced06f5b4a00d82c6f561",
+    "name": {
+      "zh-cn": "长息防护服",
+      "en-us": "Eternal Xiranite Overalls",
+      "ja-jp": "流転防護服",
+      "ko-kr": "식양의 숨결 방호복",
+      "zh-tw": "長息防護服",
+      "ru-ru": "Комбинезон «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3da1ae4293dced06f5b4a00d82c6f561.png"
+    }
+  },
+  {
+    "id": "3f724ed190b949b445763a738880f9c4",
+    "name": {
+      "zh-cn": "动火用手甲·壹型",
+      "en-us": "Hot Work Gauntlets T1",
+      "ja-jp": "火山用ガントレットⅠ",
+      "ko-kr": "열 작업용 금속 장갑 · I",
+      "zh-tw": "動火用手甲·I",
+      "ru-ru": "Рукавицы «Термоудар» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3f724ed190b949b445763a738880f9c4.png"
+    }
+  },
+  {
+    "id": "3ff5d461f719e51cc8a2faa5e1ff62f8",
+    "name": {
+      "zh-cn": "蚀电屏蔽电池·壹型",
+      "en-us": "Mordvolt Insulation Battery T1",
+      "ja-jp": "蝕電遮断バッテリーⅠ",
+      "ko-kr": "침식 차단 배터리 · I",
+      "zh-tw": "蝕電絕緣電池·I",
+      "ru-ru": "Изолированная батарея «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3ff5d461f719e51cc8a2faa5e1ff62f8.png"
+    }
+  },
+  {
+    "id": "4a6edcee0f3bec21cdf86b5f7f90b1b1",
+    "name": {
+      "zh-cn": "测试型重甲·壹型",
+      "en-us": "Prototype Heavy Armor T1",
+      "ja-jp": "試作型重防具Ⅰ",
+      "ko-kr": "시험형 중갑 · I",
+      "zh-tw": "測試型重甲·I",
+      "ru-ru": "Прототип тяжелой брони К1"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4a6edcee0f3bec21cdf86b5f7f90b1b1.png"
+    }
+  },
+  {
+    "id": "4de9e4201e514f3b1d8c64a427ea2e7d",
+    "name": {
+      "zh-cn": "纾难识别牌·壹型",
+      "en-us": "Redeemer Tag T1",
+      "ja-jp": "救国識別札Ⅰ",
+      "ko-kr": "위기 탈출 식별 패널 · I",
+      "zh-tw": "紓難識別證·I",
+      "ru-ru": "Жетон «Освободитель» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4de9e4201e514f3b1d8c64a427ea2e7d.png"
+    }
+  },
+  {
+    "id": "4f82118b96d5e85b9292597c3898dc6a",
+    "name": {
+      "zh-cn": "巡行信使陀螺",
+      "en-us": "Roving MSGR Gyro",
+      "ja-jp": "遍歴トランスポーターのスピナー",
+      "ko-kr": "순행 전달자 팽이",
+      "zh-tw": "巡行信使陀螺",
+      "ru-ru": "Спиннер гонца-странника"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4f82118b96d5e85b9292597c3898dc6a.png"
+    }
+  },
+  {
+    "id": "5b6dcf13b4155afd1ea2145bce7d1882",
+    "name": {
+      "zh-cn": "蚀电屏蔽手套·壹型",
+      "en-us": "Mordvolt Insulation Gloves T1",
+      "ja-jp": "蝕電遮断グローブⅠ",
+      "ko-kr": "침식 차단 장갑 · I",
+      "zh-tw": "蝕電絕緣手套·I",
+      "ru-ru": "Изолированные перчатки «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5b6dcf13b4155afd1ea2145bce7d1882.png"
+    }
+  },
+  {
+    "id": "5b7c7c7e86c3c5510e1ac6537abd4c5f",
+    "name": {
+      "zh-cn": "长息轻护甲",
+      "en-us": "Eternal Xiranite Light Armor",
+      "ja-jp": "流転軽防具",
+      "ko-kr": "식양의 숨결 경량 방어구",
+      "zh-tw": "長息輕護甲",
+      "ru-ru": "Легкая броня «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5b7c7c7e86c3c5510e1ac6537abd4c5f.png"
+    }
+  },
+  {
+    "id": "5b32b95a8338a939ce37c7fb7abb8b04",
+    "name": {
+      "zh-cn": "50式应龙软甲",
+      "en-us": "Type 50 Yinglung Soft Armor",
+      "ja-jp": "50式応龍ソフトアーマー",
+      "ko-kr": "응룡 50식 연갑",
+      "zh-tw": "50式應龍軟甲",
+      "ru-ru": "Мягкая броня «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5b32b95a8338a939ce37c7fb7abb8b04.png"
+    }
+  },
+  {
+    "id": "5b7087c7f2b88473eab3703f4edb7de1",
+    "name": {
+      "zh-cn": "集成实训护手",
+      "en-us": "AIC Fieldwork Hands",
+      "ja-jp": "集成訓練プロテクター",
+      "ko-kr": "통합 실전 훈련 보호 장갑",
+      "zh-tw": "集成實訓護手",
+      "ru-ru": "Краги «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5b7087c7f2b88473eab3703f4edb7de1.png"
+    }
+  },
+  {
+    "id": "5bbe157c88162db461fa97a606148d4f",
+    "name": {
+      "zh-cn": "落潮轻甲",
+      "en-us": "Tide Fall Light Armor",
+      "ja-jp": "干潮軽防具",
+      "ko-kr": "낙조 경갑",
+      "zh-tw": "落潮輕甲",
+      "ru-ru": "Легкая броня «Спад прилива»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5bbe157c88162db461fa97a606148d4f.png"
+    }
+  },
+  {
+    "id": "5c04591657c21c2b63af93189a748cb6",
+    "name": {
+      "zh-cn": "集成实训突袭护甲",
+      "en-us": "AIC Fieldwork Assault Armor",
+      "ja-jp": "集成訓練強襲防具",
+      "ko-kr": "통합 실전 훈련 습격 방어구",
+      "zh-tw": "集成實訓突襲護甲",
+      "ru-ru": "Штурмовая броня «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5c04591657c21c2b63af93189a748cb6.png"
+    }
+  },
+  {
+    "id": "5df4c557aa15b9d2143bdf9b4df4a6d6",
+    "name": {
+      "zh-cn": "生物辅助手甲·壹型",
+      "en-us": "LYNX Gauntlets T1",
+      "ja-jp": "生物補助手袋Ⅰ",
+      "ko-kr": "생체 보조 금속 장갑 · I",
+      "zh-tw": "生物輔助手甲·I",
+      "ru-ru": "Рукавицы «Рысь» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5df4c557aa15b9d2143bdf9b4df4a6d6.png"
+    }
+  },
+  {
+    "id": "05e8444249fd3e905b9930a51e3875f8",
+    "name": {
+      "zh-cn": "浊流切割炬",
+      "en-us": "Turbid Cutting Torch",
+      "ja-jp": "濁流ホットカッター",
+      "ko-kr": "탁류 화염 절단기",
+      "zh-tw": "濁流切割炬",
+      "ru-ru": "Антиморовый газовый резак"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/05e8444249fd3e905b9930a51e3875f8.png"
+    }
+  },
+  {
+    "id": "5f733ed558e3310554cad39eb24ffe1d",
+    "name": {
+      "zh-cn": "50式应龙手套",
+      "en-us": "Type 50 Yinglung Hands PPE",
+      "ja-jp": "50式応龍グローブ",
+      "ko-kr": "응룡 50식 장갑",
+      "zh-tw": "50式應龍手套",
+      "ru-ru": "СИЗ для рук «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5f733ed558e3310554cad39eb24ffe1d.png"
+    }
+  },
+  {
+    "id": "5fc603d759e11332099f26c11757d173",
+    "name": {
+      "zh-cn": "动火用储能匣",
+      "en-us": "Hot Work Power Bank",
+      "ja-jp": "火山用パワーバッテリー",
+      "ko-kr": "열 작업용 에너지 저장함",
+      "zh-tw": "動火用儲能匣",
+      "ru-ru": "Аккумулятор «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5fc603d759e11332099f26c11757d173.png"
+    }
+  },
+  {
+    "id": "6a096b886fc57c98851c20185211ee76",
+    "name": {
+      "zh-cn": "M.I.警用刺刃",
+      "en-us": "MI Security Push Knife",
+      "ja-jp": "M.I.警備ナイフ",
+      "ko-kr": "M. I. 경찰용 단검",
+      "zh-tw": "M. I.警用刺刃",
+      "ru-ru": "Тычковый нож охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6a096b886fc57c98851c20185211ee76.png"
+    }
+  },
+  {
+    "id": "6acbb183d2be9a8864a5c2e4b8571f7c",
+    "name": {
+      "zh-cn": "涉渊重手甲",
+      "en-us": "Rift Trekker HVY Gauntlets",
+      "ja-jp": "渡淵ヘビーガントレット",
+      "ko-kr": "심연을 건너는 자 중형 금속 장갑",
+      "zh-tw": "涉淵重手甲",
+      "ru-ru": "Тяжелые рукавицы «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6acbb183d2be9a8864a5c2e4b8571f7c.png"
+    }
+  },
+  {
+    "id": "6b62ce00537b636cc3d87827a0db5528",
+    "name": {
+      "zh-cn": "应急压缩核",
+      "en-us": "Emergency Compression Core",
+      "ja-jp": "応急圧縮装置",
+      "ko-kr": "응급 압축 장치",
+      "zh-tw": "緊急壓縮核",
+      "ru-ru": "Аварийное ядро компрессии"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6b62ce00537b636cc3d87827a0db5528.png"
+    }
+  },
+  {
+    "id": "6bbfa7793892a3ff4a53a54fbb579fc1",
+    "name": {
+      "zh-cn": "碾骨小雕像·壹型",
+      "en-us": "Bonekrusha Figurine T1",
+      "ja-jp": "骨砕の小像Ⅰ",
+      "ko-kr": "본 크러셔 조각상 · I",
+      "zh-tw": "碾骨小雕像·I",
+      "ru-ru": "Костоломская фигурка К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6bbfa7793892a3ff4a53a54fbb579fc1.png"
+    }
+  },
+  {
+    "id": "6be99d5fa111909322081b601ae60e45",
+    "name": {
+      "zh-cn": "蚀电防护背心",
+      "en-us": "Mordvolt Resistant Vest",
+      "ja-jp": "蝕電防護ベスト",
+      "ko-kr": "침식 방호 조끼",
+      "zh-tw": "蝕電防護背心",
+      "ru-ru": "Резистентный жилет «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6be99d5fa111909322081b601ae60e45.png"
+    }
+  },
+  {
+    "id": "6c49f67a03261c404fe4c394fdbd7aed",
+    "name": {
+      "zh-cn": "动火用测温镜",
+      "en-us": "Hot Work Pyrometer",
+      "ja-jp": "火山用温度測定器",
+      "ko-kr": "열 작업용 온도 측정기",
+      "zh-tw": "動火用測溫鏡",
+      "ru-ru": "Пирометр «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6c49f67a03261c404fe4c394fdbd7aed.png"
+    }
+  },
+  {
+    "id": "6c67c14ec6fd8bfe0a687570cc38f61d",
+    "name": {
+      "zh-cn": "拓荒增重钢甲",
+      "en-us": "Frontiers HVY Steel Plate",
+      "ja-jp": "パイオニア重量鋼製防具",
+      "ko-kr": "개척자 가중 강철 방어구",
+      "zh-tw": "拓荒增重鋼甲",
+      "ru-ru": "Тяжелая стальная пластина «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6c67c14ec6fd8bfe0a687570cc38f61d.png"
+    }
+  },
+  {
+    "id": "6d2d2435a62f0ae5dfe6e06b107cc9eb",
+    "name": {
+      "zh-cn": "涉渊轻裹手",
+      "en-us": "Rift Trekker LITE Wraps",
+      "ja-jp": "渡淵ライトハンドガード",
+      "ko-kr": "심연을 건너는 자 경량 보호대",
+      "zh-tw": "涉淵輕裹手",
+      "ru-ru": "Облегченные обмотки «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6d2d2435a62f0ae5dfe6e06b107cc9eb.png"
+    }
+  },
+  {
+    "id": "6f14a1fce826d99b626f212442e05089",
+    "name": {
+      "zh-cn": "50式应龙重甲·贰型",
+      "en-us": "Type 50 Yinglung Heavy Armor T2",
+      "ja-jp": "50式応龍重防具Ⅱ",
+      "ko-kr": "응룡 50식 중갑 · II",
+      "zh-tw": "50式應龍重甲·II",
+      "ru-ru": "Тяжелая броня «Инлун-50» К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6f14a1fce826d99b626f212442e05089.png"
+    }
+  },
+  {
+    "id": "6fe89444a0a71e92ccd1c8e2f33495a6",
+    "name": {
+      "zh-cn": "轻超域轻护手",
+      "en-us": "Æthertech Light Gloves",
+      "ja-jp": "軽量超域プロテクター",
+      "ko-kr": "경량 초자연 경량 보호 장갑",
+      "zh-tw": "輕超域輕護手",
+      "ru-ru": "Легкие перчатки «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/6fe89444a0a71e92ccd1c8e2f33495a6.png"
+    }
+  },
+  {
+    "id": "7a8fe4ddf7032458fd3bce5e18360112",
+    "name": {
+      "zh-cn": "脉冲式探针",
+      "en-us": "Pulser Labs Probe",
+      "ja-jp": "パルス式探針",
+      "ko-kr": "펄스식 시험침",
+      "zh-tw": "脈衝式探針",
+      "ru-ru": "Зонд «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7a8fe4ddf7032458fd3bce5e18360112.png"
+    }
+  },
+  {
+    "id": "7a31ecbb5497c17e2c6cd751a6ee3b96",
+    "name": {
+      "zh-cn": "天灾防护滤芯",
+      "en-us": "Catastrophe Filter",
+      "ja-jp": "天災防護フィルター",
+      "ko-kr": "재앙 방호 필터",
+      "zh-tw": "天災防護濾心",
+      "ru-ru": "Фильтр «Катастрофа»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7a31ecbb5497c17e2c6cd751a6ee3b96.png"
+    }
+  },
+  {
+    "id": "7c7feaa3349335e4a919ecde3f276996",
+    "name": {
+      "zh-cn": "M.I.警用护甲",
+      "en-us": "MI Security Armor",
+      "ja-jp": "M.I.警備防具",
+      "ko-kr": "M. I. 경찰용 방어구",
+      "zh-tw": "M. I.警用護甲",
+      "ru-ru": "Броня охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7c7feaa3349335e4a919ecde3f276996.png"
+    }
+  },
+  {
+    "id": "7c647ad5aedbea8d905651f2738175c1",
+    "name": {
+      "zh-cn": "涉渊白刃",
+      "en-us": "Rift Trekker Silver Blade",
+      "ja-jp": "渡淵白刃",
+      "ko-kr": "심연을 건너는 자 검날",
+      "zh-tw": "涉淵白刃",
+      "ru-ru": "Серебряный клинок «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7c647ad5aedbea8d905651f2738175c1.png"
+    }
+  },
+  {
+    "id": "7ccf68b0cb0a8ad1696535da18673779",
+    "name": {
+      "zh-cn": "拓荒通信器",
+      "en-us": "Frontiers Comm",
+      "ja-jp": "パイオニア通信機",
+      "ko-kr": "개척자 통신기",
+      "zh-tw": "拓荒通訊器",
+      "ru-ru": "Рация «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7ccf68b0cb0a8ad1696535da18673779.png"
+    }
+  },
+  {
+    "id": "7d40a48e1c7dc575099861c6d710f083",
+    "name": {
+      "zh-cn": "脉冲式校准器",
+      "en-us": "Pulser Labs Calibrator",
+      "ja-jp": "パルス式校正器",
+      "ko-kr": "펄스식 교정기",
+      "zh-tw": "脈衝式校準器",
+      "ru-ru": "Калибратор «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7d40a48e1c7dc575099861c6d710f083.png"
+    }
+  },
+  {
+    "id": "7f4a0454afb8f6c9c7c39164802421b6",
+    "name": {
+      "zh-cn": "点剑定位信标",
+      "en-us": "Swordmancer NAV Beacon",
+      "ja-jp": "宏山点剣定位ビーコン",
+      "ko-kr": "검술사 위치 신호기",
+      "zh-tw": "點劍定位信標",
+      "ru-ru": "Маячок «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7f4a0454afb8f6c9c7c39164802421b6.png"
+    }
+  },
+  {
+    "id": "7f559dc199c822f30e925f143735e6bd",
+    "name": {
+      "zh-cn": "集成实训钢甲",
+      "en-us": "AIC Fieldwork Plate",
+      "ja-jp": "集成訓練鋼製防具",
+      "ko-kr": "통합 실전 훈련 강철 방어구",
+      "zh-tw": "集成實訓鋼甲",
+      "ru-ru": "Пластина «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7f559dc199c822f30e925f143735e6bd.png"
+    }
+  },
+  {
+    "id": "8d670ebb0ccad51e6029de64c9443031",
+    "name": {
+      "zh-cn": "阿伯莉传感芯片",
+      "en-us": "Aburrey Sensor Chip",
+      "ja-jp": "アブリーセンサーチップ",
+      "ko-kr": "아부레이 센서 칩",
+      "zh-tw": "阿伯莉感測晶片",
+      "ru-ru": "Сенсорный чип «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8d670ebb0ccad51e6029de64c9443031.png"
+    }
+  },
+  {
+    "id": "8e6c81d65f9e77bb900d8240ddb19ff3",
+    "name": {
+      "zh-cn": "悬河供氧栓",
+      "en-us": "Hanging River O2 Tube",
+      "ja-jp": "懸河ガス供給装置",
+      "ko-kr": "현하 산소 공급 장치",
+      "zh-tw": "懸河供氧栓",
+      "ru-ru": "Кислородная трубка «Висячая река»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8e6c81d65f9e77bb900d8240ddb19ff3.png"
+    }
+  },
+  {
+    "id": "8f7bfd15662c5eb6c6b48c4d1422fcd8",
+    "name": {
+      "zh-cn": "轻超域护手",
+      "en-us": "Æthertech Gloves",
+      "ja-jp": "軽量超域ガントレット",
+      "ko-kr": "경량 초자연 보호 장갑",
+      "zh-tw": "輕超域護手",
+      "ru-ru": "Перчатки «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8f7bfd15662c5eb6c6b48c4d1422fcd8.png"
+    }
+  },
+  {
+    "id": "9a5671fcefef89317a7c8997518e5997",
+    "name": {
+      "zh-cn": "长息导能护手",
+      "en-us": "Eternal Xiranite Channeling Gloves",
+      "ja-jp": "流転伝導プロテクター",
+      "ko-kr": "식양의 숨결 전도 보호 장갑",
+      "zh-tw": "長息導能護手",
+      "ru-ru": "Проводящие перчатки «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9a5671fcefef89317a7c8997518e5997.png"
+    }
+  },
+  {
+    "id": "9af4344bc991945f3b64f96f4281968f",
+    "name": {
+      "zh-cn": "M.I.警用刺刃·壹型",
+      "en-us": "MI Security Push Knife T1",
+      "ja-jp": "M.I.警備ナイフⅠ",
+      "ko-kr": "M. I. 경찰용 단검 · I",
+      "zh-tw": "M. I.警用刺刃·I",
+      "ru-ru": "Тычковый нож охраны «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9af4344bc991945f3b64f96f4281968f.png"
+    }
+  },
+  {
+    "id": "9d6109d54a8a7e415effddef2bdb1a0b",
+    "name": {
+      "zh-cn": "涉渊护手",
+      "en-us": "Rift Trekker Gloves",
+      "ja-jp": "渡淵プロテクター",
+      "ko-kr": "심연을 건너는 자 보호 장갑",
+      "zh-tw": "涉淵護手",
+      "ru-ru": "Перчатки «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9d6109d54a8a7e415effddef2bdb1a0b.png"
+    }
+  },
+  {
+    "id": "9f4344fac65e0ef7a78e1087cbfba9fa",
+    "name": {
+      "zh-cn": "清波竹刃",
+      "en-us": "Qingbo Bamboo Cutter",
+      "ja-jp": "清波竹製短剣",
+      "ko-kr": "청파죽인",
+      "zh-tw": "清波竹刃",
+      "ru-ru": "Бамбуковый клинок «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9f4344fac65e0ef7a78e1087cbfba9fa.png"
+    }
+  },
+  {
+    "id": "11f75a7133fca09ff562121967f4c13a",
+    "name": {
+      "zh-cn": "动火用外骨骼",
+      "en-us": "Hot Work Exoskeleton",
+      "ja-jp": "火山用パワードスーツ",
+      "ko-kr": "열 작업용 강화 골격",
+      "zh-tw": "動火用外骨骼",
+      "ru-ru": "Экзоскелет «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/11f75a7133fca09ff562121967f4c13a.png"
+    }
+  },
+  {
+    "id": "12a3fbe63190056f9c9ff2c4476b6ece",
+    "name": {
+      "zh-cn": "点剑轻装甲",
+      "en-us": "Swordmancer Light Armor",
+      "ja-jp": "宏山点剣ライトアーマー",
+      "ko-kr": "검술사 경장갑",
+      "zh-tw": "點劍輕裝甲",
+      "ru-ru": "Легкая броня «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/12a3fbe63190056f9c9ff2c4476b6ece.png"
+    }
+  },
+  {
+    "id": "0013b4cccae60799c696ea4a808b348e",
+    "name": {
+      "zh-cn": "集成化战术手套",
+      "en-us": "AIC Tactical Gloves",
+      "ja-jp": "集成戦闘用グローブ",
+      "ko-kr": "통합형 전술 장갑",
+      "zh-tw": "整合化戰術手套",
+      "ru-ru": "Тактические перчатки АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0013b4cccae60799c696ea4a808b348e.png"
+    }
+  },
+  {
+    "id": "15b2b31f42fee17418dfd1b2159cb8aa",
+    "name": {
+      "zh-cn": "集成实训护甲",
+      "en-us": "AIC Fieldwork Armor",
+      "ja-jp": "集成訓練防具",
+      "ko-kr": "통합 실전 훈련 방어구",
+      "zh-tw": "集成實訓護甲",
+      "ru-ru": "Броня «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/15b2b31f42fee17418dfd1b2159cb8aa.png"
+    }
+  },
+  {
+    "id": "16a175152705585f6390e369fbeb7559",
+    "name": {
+      "zh-cn": "简易手甲",
+      "en-us": "Basic Gauntlets",
+      "ja-jp": "簡易ガントレット",
+      "ko-kr": "간편 금속 장갑",
+      "zh-tw": "簡易手甲",
+      "ru-ru": "Базовые рукавицы"
+    },
+    "rarity": "equip_rarity_1",
+    "level": "equip_level_10",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/16a175152705585f6390e369fbeb7559.png"
+    }
+  },
+  {
+    "id": "22e4ea26ef35acc7a9d748177d54f46e",
+    "name": {
+      "zh-cn": "50式应龙短刃",
+      "en-us": "Type 50 Yinglung Knife",
+      "ja-jp": "50式応龍短剣",
+      "ko-kr": "응룡 50식 단검",
+      "zh-tw": "50式應龍短刃",
+      "ru-ru": "Нож «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/22e4ea26ef35acc7a9d748177d54f46e.png"
+    }
+  },
+  {
+    "id": "24cbea123cde77c251d896b9f3d74922",
+    "name": {
+      "zh-cn": "50式应龙护手",
+      "en-us": "Type 50 Yinglung Gloves",
+      "ja-jp": "50式応龍プロテクター",
+      "ko-kr": "응룡 50식 보호 장갑",
+      "zh-tw": "50式應龍護手",
+      "ru-ru": "Перчатки «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/24cbea123cde77c251d896b9f3d74922.png"
+    }
+  },
+  {
+    "id": "27a6cef2a710a0aa27427d1c731bfb98",
+    "name": {
+      "zh-cn": "碾骨腕带·壹型",
+      "en-us": "Bonekrusha Wristband T1",
+      "ja-jp": "骨砕のグローブⅠ",
+      "ko-kr": "본 크러셔 장갑(손목) · I",
+      "zh-tw": "碾骨腕帶·I",
+      "ru-ru": "Костоломские краги К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/27a6cef2a710a0aa27427d1c731bfb98.png"
+    }
+  },
+  {
+    "id": "28ad0cef706fc4750f08ed34bf8c742d",
+    "name": {
+      "zh-cn": "点剑重装甲·壹型",
+      "en-us": "Swordmancer Heavy Armor T1",
+      "ja-jp": "宏山点剣ヘビーアーマーⅠ",
+      "ko-kr": "검술사 중장갑 · I",
+      "zh-tw": "點劍重裝甲·I",
+      "ru-ru": "Тяжелая броня «Мастер меча» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/28ad0cef706fc4750f08ed34bf8c742d.png"
+    }
+  },
+  {
+    "id": "32a7304fa0f2b2ef8e6d8eefe50ed19b",
+    "name": {
+      "zh-cn": "轻超域腕表",
+      "en-us": "Æthertech Watch",
+      "ja-jp": "軽量超域腕時計",
+      "ko-kr": "경량 초자연 손목시계",
+      "zh-tw": "輕超域腕錶",
+      "ru-ru": "Часы «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/32a7304fa0f2b2ef8e6d8eefe50ed19b.png"
+    }
+  },
+  {
+    "id": "32e9c5be05501cf18d346177c628393a",
+    "name": {
+      "zh-cn": "集成实训重械护手",
+      "en-us": "AIC Fieldwork Mecha-Gloves",
+      "ja-jp": "集成訓練重装プロテクター",
+      "ko-kr": "통합 실전 훈련 중장비 보호 장갑",
+      "zh-tw": "集成實訓重械護手",
+      "ru-ru": "Мехперчатки «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/32e9c5be05501cf18d346177c628393a.png"
+    }
+  },
+  {
+    "id": "33ef8b49b1a3ed62f8432da1157cdf9e",
+    "name": {
+      "zh-cn": "浊流切割炬·壹型",
+      "en-us": "Turbid Cutting Torch T1",
+      "ja-jp": "濁流ホットカッターⅠ",
+      "ko-kr": "탁류 화염 절단기 · I",
+      "zh-tw": "濁流切割炬·I",
+      "ru-ru": "Антиморовый газовый резак К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/33ef8b49b1a3ed62f8432da1157cdf9e.png"
+    }
+  },
+  {
+    "id": "44a41186aca186dc2d90a1275abc3247",
+    "name": {
+      "zh-cn": "集成化合金板",
+      "en-us": "AIC Alloy Plate",
+      "ja-jp": "集成合金板",
+      "ko-kr": "통합형 합금판",
+      "zh-tw": "整合化合金板",
+      "ru-ru": "Литая пластина АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/44a41186aca186dc2d90a1275abc3247.png"
+    }
+  },
+  {
+    "id": "48a7bb00e6c8abf1641c720cbda8ebd2",
+    "name": {
+      "zh-cn": "集成实训医疗护甲",
+      "en-us": "AIC Fieldwork Medic Armor",
+      "ja-jp": "集成訓練医療防具",
+      "ko-kr": "통합 실전 훈련 의료 방어구",
+      "zh-tw": "集成實訓醫療護甲",
+      "ru-ru": "Медицинская броня «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/48a7bb00e6c8abf1641c720cbda8ebd2.png"
+    }
+  },
+  {
+    "id": "050f9dae42b272d885fccba82d051b70",
+    "name": {
+      "zh-cn": "点剑火石",
+      "en-us": "Swordmancer Flint",
+      "ja-jp": "宏山点剣火石",
+      "ko-kr": "검술사 부싯돌",
+      "zh-tw": "點劍火石",
+      "ru-ru": "Кремень «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/050f9dae42b272d885fccba82d051b70.png"
+    }
+  },
+  {
+    "id": "50fc91d3ac6b6d8ec398a01e7a52bb65",
+    "name": {
+      "zh-cn": "应急联络仪",
+      "en-us": "Emergency Comm",
+      "ja-jp": "応急通信機",
+      "ko-kr": "응급 통신기",
+      "zh-tw": "緊急聯絡儀",
+      "ru-ru": "Аварийная рация"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/50fc91d3ac6b6d8ec398a01e7a52bb65.png"
+    }
+  },
+  {
+    "id": "51a37b21d024b195fdc502f24e4f9267",
+    "name": {
+      "zh-cn": "落潮轻甲·壹型",
+      "en-us": "Tide Fall Light Armor T1",
+      "ja-jp": "干潮軽防具Ⅰ",
+      "ko-kr": "낙조 경갑 · I",
+      "zh-tw": "落潮輕甲·I",
+      "ru-ru": "Легкая броня «Спад прилива» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/51a37b21d024b195fdc502f24e4f9267.png"
+    }
+  },
+  {
+    "id": "55a0466700d4aa7aa42405d333a624ca",
+    "name": {
+      "zh-cn": "纾难重甲",
+      "en-us": "Redeemer Plates",
+      "ja-jp": "救国重防具",
+      "ko-kr": "위기 탈출 중장갑",
+      "zh-tw": "紓難重甲",
+      "ru-ru": "Латы «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/55a0466700d4aa7aa42405d333a624ca.png"
+    }
+  },
+  {
+    "id": "57a362574f478bda9a16be176173f697",
+    "name": {
+      "zh-cn": "旧锋装甲",
+      "en-us": "Grizzled Edge Armor",
+      "ja-jp": "旧鋒防具",
+      "ko-kr": "고검의 잔향 장갑",
+      "zh-tw": "舊鋒裝甲",
+      "ru-ru": "Броня «Потертое лезвие»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/57a362574f478bda9a16be176173f697.png"
+    }
+  },
+  {
+    "id": "057de6a652705c7358fe65ec78217e66",
+    "name": {
+      "zh-cn": "拓荒护甲·壹型",
+      "en-us": "Frontiers Armor T1",
+      "ja-jp": "パイオニア防具Ⅰ",
+      "ko-kr": "개척자 방어구 · I",
+      "zh-tw": "拓荒護甲·I",
+      "ru-ru": "Броня «Колонист» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/057de6a652705c7358fe65ec78217e66.png"
+    }
+  },
+  {
+    "id": "59b594ef1fbfd72589b7d0dfe454c548",
+    "name": {
+      "zh-cn": "蚀电屏蔽电池",
+      "en-us": "Mordvolt Insulation Battery",
+      "ja-jp": "蝕電遮断バッテリー",
+      "ko-kr": "침식 차단 배터리",
+      "zh-tw": "蝕電絕緣電池",
+      "ru-ru": "Изолированная батарея «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/59b594ef1fbfd72589b7d0dfe454c548.png"
+    }
+  },
+  {
+    "id": "61e7607e07e7bfc6bf81cd34efb12ce0",
+    "name": {
+      "zh-cn": "纾难印章·壹型",
+      "en-us": "Redeemer Seal T1",
+      "ja-jp": "救国印章Ⅰ",
+      "ko-kr": "위기 탈출 도장 · I",
+      "zh-tw": "紓難印章·I",
+      "ru-ru": "Печать «Освободитель» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/61e7607e07e7bfc6bf81cd34efb12ce0.png"
+    }
+  },
+  {
+    "id": "62ccca6a73a337bef7fc1fb09e47775f",
+    "name": {
+      "zh-cn": "动火用隔温板",
+      "en-us": "Hot Work Insulation Slab",
+      "ja-jp": "火山用遮熱板",
+      "ko-kr": "열 작업용 단열판",
+      "zh-tw": "動火用隔溫板",
+      "ru-ru": "Изолированная пластина «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/62ccca6a73a337bef7fc1fb09e47775f.png"
+    }
+  },
+  {
+    "id": "63a33c27e81176b29cdd914645fe073d",
+    "name": {
+      "zh-cn": "壤流轻甲",
+      "en-us": "Xiranflow Light Armor",
+      "ja-jp": "壌流軽防具",
+      "ko-kr": "식양의 흐름 경갑",
+      "zh-tw": "壤流輕甲",
+      "ru-ru": "Легкая броня «Ксиранад»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/63a33c27e81176b29cdd914645fe073d.png"
+    }
+  },
+  {
+    "id": "63cc2d7487106671a5cb76ea55b607be",
+    "name": {
+      "zh-cn": "集成实训排障刀",
+      "en-us": "AIC Fieldwork Machete",
+      "ja-jp": "集成訓練多機能ナイフ",
+      "ko-kr": "통합 실전 훈련 정글도",
+      "zh-tw": "集成實訓排障刀",
+      "ru-ru": "Мачете «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/63cc2d7487106671a5cb76ea55b607be.png"
+    }
+  },
+  {
+    "id": "69c4635bd893ea7bb5372e768ab69ab7",
+    "name": {
+      "zh-cn": "巡行信使手套·壹型",
+      "en-us": "Roving MSGR Fists T1",
+      "ja-jp": "遍歴トランスポーターグローブⅠ",
+      "ko-kr": "순행 전달자 장갑 · I",
+      "zh-tw": "巡行信使手套·I",
+      "ru-ru": "Защита рук гонца-странника К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/69c4635bd893ea7bb5372e768ab69ab7.png"
+    }
+  },
+  {
+    "id": "70abf786fd0d947ebf41a1e32b3b64ec",
+    "name": {
+      "zh-cn": "M.I.警用手套·壹型",
+      "en-us": "MI Security Gloves T1",
+      "ja-jp": "M.I.警備グローブⅠ",
+      "ko-kr": "M. I. 경찰용 장갑 · I",
+      "zh-tw": "M. I.警用手套·I",
+      "ru-ru": "Перчатки охраны «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/70abf786fd0d947ebf41a1e32b3b64ec.png"
+    }
+  },
+  {
+    "id": "71cfdd259127e66a1250cf6851090054",
+    "name": {
+      "zh-cn": "险关装甲",
+      "en-us": "Deep Rampart Armor",
+      "ja-jp": "天険防具",
+      "ko-kr": "관문 장갑",
+      "zh-tw": "險關裝甲",
+      "ru-ru": "Броня «Далекий бастион»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/71cfdd259127e66a1250cf6851090054.png"
+    }
+  },
+  {
+    "id": "072a9ec32cf7ef7d2aef1a8759b294aa",
+    "name": {
+      "zh-cn": "矿场防护服·壹型",
+      "en-us": "Miner Overalls T1",
+      "ja-jp": "鉱山防護服Ⅰ",
+      "ko-kr": "광산 방호복 · I",
+      "zh-tw": "礦場防護服·I",
+      "ru-ru": "Комбинезон шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/072a9ec32cf7ef7d2aef1a8759b294aa.png"
+    }
+  },
+  {
+    "id": "73af8aabf7e462ce9c8cf0d6d099ecdb",
+    "name": {
+      "zh-cn": "集成实训刃装短锯",
+      "en-us": "AIC Fieldwork CQB Hacksaw",
+      "ja-jp": "集成訓練剣術チェーンソー",
+      "ko-kr": "통합 실전 훈련 도검형 톱",
+      "zh-tw": "集成實訓刃裝短鋸",
+      "ru-ru": "Ножовка для ближнего боя «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/73af8aabf7e462ce9c8cf0d6d099ecdb.png"
+    }
+  },
+  {
+    "id": "77e9eae4b10d4093025b1ff4cbe86148",
+    "name": {
+      "zh-cn": "生物辅助护板",
+      "en-us": "LYNX Slab",
+      "ja-jp": "生物補助プレート",
+      "ko-kr": "생체 보조 보호판",
+      "zh-tw": "生物輔助護板",
+      "ru-ru": "Пластина «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/77e9eae4b10d4093025b1ff4cbe86148.png"
+    }
+  },
+  {
+    "id": "79db5c84498a9e1c35735c73ff60f4da",
+    "name": {
+      "zh-cn": "50式应龙雷达",
+      "en-us": "Type 50 Yinglung Radar",
+      "ja-jp": "50式応龍レーダー",
+      "ko-kr": "응룡 50식 탐지기",
+      "zh-tw": "50式應龍雷達",
+      "ru-ru": "Радар «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/79db5c84498a9e1c35735c73ff60f4da.png"
+    }
+  },
+  {
+    "id": "79f017acc9eb4cbde933f91b82c5e180",
+    "name": {
+      "zh-cn": "蚀电屏蔽扳手·壹型",
+      "en-us": "Mordvolt Insulation Wrench T1",
+      "ja-jp": "蝕電遮断スパナⅠ",
+      "ko-kr": "침식 차단 스패너 · I",
+      "zh-tw": "蝕電絕緣扳手·I",
+      "ru-ru": "Изолированный ключ «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/79f017acc9eb4cbde933f91b82c5e180.png"
+    }
+  },
+  {
+    "id": "082f34102c596864bd7a0d057131b2ff",
+    "name": {
+      "zh-cn": "阿伯莉侦听芯片",
+      "en-us": "Aburrey Auditory Chip",
+      "ja-jp": "アブリー聴覚チップ",
+      "ko-kr": "아부레이 도청 칩",
+      "zh-tw": "阿伯莉偵聽晶片",
+      "ru-ru": "Слуховой чип «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/082f34102c596864bd7a0d057131b2ff.png"
+    }
+  },
+  {
+    "id": "85baa1c2edca6613bcfaabceb3b65a7b",
+    "name": {
+      "zh-cn": "集成化轻甲",
+      "en-us": "AIC Light Armor",
+      "ja-jp": "集成軽防具",
+      "ko-kr": "통합형 경갑",
+      "zh-tw": "整合化輕甲",
+      "ru-ru": "Легкая броня АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/85baa1c2edca6613bcfaabceb3b65a7b.png"
+    }
+  },
+  {
+    "id": "86fb6299afa7dde05783b8f69397e4fd",
+    "name": {
+      "zh-cn": "矿场压缩核",
+      "en-us": "Miner Compression Core",
+      "ja-jp": "鉱山圧縮装置",
+      "ko-kr": "광산 압축 장치",
+      "zh-tw": "礦場壓縮核",
+      "ru-ru": "Ядро компрессии шахтера"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/86fb6299afa7dde05783b8f69397e4fd.png"
+    }
+  },
+  {
+    "id": "94d0fffb5ccf347d9b919e88d1e2aea7",
+    "name": {
+      "zh-cn": "巡行信使手套",
+      "en-us": "Roving MSGR Fists",
+      "ja-jp": "遍歴トランスポーターグローブ",
+      "ko-kr": "순행 전달자 장갑",
+      "zh-tw": "巡行信使手套",
+      "ru-ru": "Защита рук гонца-странника"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/94d0fffb5ccf347d9b919e88d1e2aea7.png"
+    }
+  },
+  {
+    "id": "94ed9a7f2507f91fe473387a56d0d9ce",
+    "name": {
+      "zh-cn": "拓荒增量供氧栓·壹型",
+      "en-us": "Frontiers Extra O2 Tube T1",
+      "ja-jp": "パイオニアガス供給強化装置Ⅰ",
+      "ko-kr": "개척자 증량 산소 공급 장치 · I",
+      "zh-tw": "拓荒增量供氧栓·I",
+      "ru-ru": "Улучшенная кислородная трубка «Колонист» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/94ed9a7f2507f91fe473387a56d0d9ce.png"
+    }
+  },
+  {
+    "id": "94fe66974db949a06dc57b60912a12af",
+    "name": {
+      "zh-cn": "点剑纤维护甲",
+      "en-us": "Swordmancer Fiber Armor",
+      "ja-jp": "宏山点剣繊維防具",
+      "ko-kr": "검술사 섬유 방어구",
+      "zh-tw": "點劍纖維護甲",
+      "ru-ru": "Волоконная броня «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/94fe66974db949a06dc57b60912a12af.png"
+    }
+  },
+  {
+    "id": "95e4c20c5f0d529b976aad48f353a926",
+    "name": {
+      "zh-cn": "清波轻甲",
+      "en-us": "Qingbo Light Armor",
+      "ja-jp": "清波軽防具",
+      "ko-kr": "청파 경갑",
+      "zh-tw": "清波輕甲",
+      "ru-ru": "Легкая броня «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/95e4c20c5f0d529b976aad48f353a926.png"
+    }
+  },
+  {
+    "id": "97caddb83e0c2b9b9632ac510fd4733d",
+    "name": {
+      "zh-cn": "点剑重装甲",
+      "en-us": "Swordmancer Heavy Armor",
+      "ja-jp": "宏山点剣ヘビーアーマー",
+      "ko-kr": "검술사 중장갑",
+      "zh-tw": "點劍重裝甲",
+      "ru-ru": "Тяжелая броня «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/97caddb83e0c2b9b9632ac510fd4733d.png"
+    }
+  },
+  {
+    "id": "113fdb379aeb62748d2c2f0e746f4678",
+    "name": {
+      "zh-cn": "涉渊重甲",
+      "en-us": "Rift Trekker Heavy Armor",
+      "ja-jp": "渡淵重防具",
+      "ko-kr": "심연을 건너는 자 중갑",
+      "zh-tw": "涉淵重甲",
+      "ru-ru": "Тяжелая броня «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/113fdb379aeb62748d2c2f0e746f4678.png"
+    }
+  },
+  {
+    "id": "135abba17faaa28389c84205a7a91dc2",
+    "name": {
+      "zh-cn": "矿场手套·贰型",
+      "en-us": "Miner Gloves T2",
+      "ja-jp": "鉱山作業用グローブⅡ",
+      "ko-kr": "광산 장갑 · II",
+      "zh-tw": "礦場手套·II",
+      "ru-ru": "Перчатки шахтера К2"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/135abba17faaa28389c84205a7a91dc2.png"
+    }
+  },
+  {
+    "id": "165c8d16e8710bfb95205214a57df5fb",
+    "name": {
+      "zh-cn": "险关手甲",
+      "en-us": "Deep Rampart Gauntlets",
+      "ja-jp": "天険ガントレット",
+      "ko-kr": "관문 금속 장갑",
+      "zh-tw": "險關手甲",
+      "ru-ru": "Рукавицы «Далекий бастион»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/165c8d16e8710bfb95205214a57df5fb.png"
+    }
+  },
+  {
+    "id": "180a868a410aba86b937bf049a62f34a",
+    "name": {
+      "zh-cn": "清波水罐",
+      "en-us": "Qingbo Cask",
+      "ja-jp": "清波水筒",
+      "ko-kr": "청파 물 항아리",
+      "zh-tw": "清波水罐",
+      "ru-ru": "Емкость «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/180a868a410aba86b937bf049a62f34a.png"
+    }
+  },
+  {
+    "id": "205c067cd37f9a23fc61cf6845bdb3a6",
+    "name": {
+      "zh-cn": "阿伯莉传感芯片·壹型",
+      "en-us": "Aburrey Sensor Chip T1",
+      "ja-jp": "アブリーセンサーチップⅠ",
+      "ko-kr": "아부레이 센서 칩 · I",
+      "zh-tw": "阿伯莉感測晶片·I",
+      "ru-ru": "Сенсорный чип «Эберрей» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/205c067cd37f9a23fc61cf6845bdb3a6.png"
+    }
+  },
+  {
+    "id": "212cac8626c647bfd9f05ac3ca5ca288",
+    "name": {
+      "zh-cn": "碾骨重护甲",
+      "en-us": "Bonekrusha Heavy Armor",
+      "ja-jp": "骨砕の重防具",
+      "ko-kr": "본 크러셔 중갑 방어구",
+      "zh-tw": "碾骨重護甲",
+      "ru-ru": "Костоломская тяжелая броня"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/212cac8626c647bfd9f05ac3ca5ca288.png"
+    }
+  },
+  {
+    "id": "216e766cea313409150c5f3249ffbf8f",
+    "name": {
+      "zh-cn": "重装信使手电",
+      "en-us": "Armored MSGR Flashlight",
+      "ja-jp": "重装トランスポーターライト",
+      "ko-kr": "중장갑 전달자 손전등",
+      "zh-tw": "重裝信使手電筒",
+      "ru-ru": "Фонарик гонца-воина"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/216e766cea313409150c5f3249ffbf8f.png"
+    }
+  },
+  {
+    "id": "217c03522fe9039901c24d6c464fb522",
+    "name": {
+      "zh-cn": "脉冲式侵入核",
+      "en-us": "Pulser Labs Invasion Core",
+      "ja-jp": "パルス式侵入装置",
+      "ko-kr": "펄스식 침입 코어",
+      "zh-tw": "脈衝式侵入核",
+      "ru-ru": "Ядро взлома «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/217c03522fe9039901c24d6c464fb522.png"
+    }
+  },
+  {
+    "id": "247a0dc85c5e79959fe59074a99c1f4d",
+    "name": {
+      "zh-cn": "集成实训重械护甲",
+      "en-us": "AIC Fieldwork Mecha-Armor",
+      "ja-jp": "集成訓練重装防具",
+      "ko-kr": "통합 실전 훈련 중장비 방어구",
+      "zh-tw": "集成實訓重械護甲",
+      "ru-ru": "Мехброня «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/247a0dc85c5e79959fe59074a99c1f4d.png"
+    }
+  },
+  {
+    "id": "319a596fe82c9167420b7fd12392dd66",
+    "name": {
+      "zh-cn": "涉渊手甲",
+      "en-us": "Rift Trekker Gauntlets",
+      "ja-jp": "渡淵ガントレット",
+      "ko-kr": "심연을 건너는 자 금속 장갑",
+      "zh-tw": "涉淵手甲",
+      "ru-ru": "Рукавицы «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/319a596fe82c9167420b7fd12392dd66.png"
+    }
+  },
+  {
+    "id": "371fa1a9528b7b393f74f7be8cd0316e",
+    "name": {
+      "zh-cn": "涌浪重装甲",
+      "en-us": "Wave Swell Heavy Armor",
+      "ja-jp": "奔浪ヘビーアーマー",
+      "ko-kr": "파도 중장갑",
+      "zh-tw": "湧浪重裝甲",
+      "ru-ru": "Тяжелая броня «Вздымающаяся волна»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/371fa1a9528b7b393f74f7be8cd0316e.png"
+    }
+  },
+  {
+    "id": "377c6a4092c7d197a22e4d3c7a243578",
+    "name": {
+      "zh-cn": "壤流短棍",
+      "en-us": "Xiranflow Baton",
+      "ja-jp": "壌流棍棒",
+      "ko-kr": "식양의 흐름 단봉",
+      "zh-tw": "壤流短棍",
+      "ru-ru": "Дубинка «Ксиранад»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/377c6a4092c7d197a22e4d3c7a243578.png"
+    }
+  },
+  {
+    "id": "432bacd2911a976a4db7b712674ad942",
+    "name": {
+      "zh-cn": "集成实训重械钢板",
+      "en-us": "AIC Fieldwork Mecha-Slab",
+      "ja-jp": "集成訓練重装鋼板",
+      "ko-kr": "통합 실전 훈련 중장비 강철판",
+      "zh-tw": "集成實訓重械鋼板",
+      "ru-ru": "Мехпластина «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/432bacd2911a976a4db7b712674ad942.png"
+    }
+  },
+  {
+    "id": "436a800120b51304303adc62c1605d8e",
+    "name": {
+      "zh-cn": "涉渊轻护甲",
+      "en-us": "Rift Trekker LITE Armor",
+      "ja-jp": "渡淵ライトアーマー",
+      "ko-kr": "심연을 건너는 자 경량 방어구",
+      "zh-tw": "涉淵輕護甲",
+      "ru-ru": "Облегченная броня «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/436a800120b51304303adc62c1605d8e.png"
+    }
+  },
+  {
+    "id": "521ee61ddfab847a5a50d7d02da48d81",
+    "name": {
+      "zh-cn": "碾骨手套",
+      "en-us": "Bonekrusha Gloves",
+      "ja-jp": "骨砕のガントレット",
+      "ko-kr": "본 크러셔 장갑",
+      "zh-tw": "碾骨手套",
+      "ru-ru": "Костоломские перчатки"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/521ee61ddfab847a5a50d7d02da48d81.png"
+    }
+  },
+  {
+    "id": "559a00af7efaccd8b86c71227314a8df",
+    "name": {
+      "zh-cn": "长息加固板·壹型",
+      "en-us": "Eternal Xiranite Bracing Slab T1",
+      "ja-jp": "流転補強板Ⅰ",
+      "ko-kr": "식양의 숨결 강화판 · I",
+      "zh-tw": "長息加固板·I",
+      "ru-ru": "Крепежная пластина «Вечный ксиранит» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/559a00af7efaccd8b86c71227314a8df.png"
+    }
+  },
+  {
+    "id": "573e79b5e3d920fbdb30efbdf5046e13",
+    "name": {
+      "zh-cn": "阿伯莉紫光灯",
+      "en-us": "Aburrey UV Lamp",
+      "ja-jp": "アブリーUVランプ",
+      "ko-kr": "아부레이 UV 램프",
+      "zh-tw": "阿伯莉紫光燈",
+      "ru-ru": "УФ-лампа «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/573e79b5e3d920fbdb30efbdf5046e13.png"
+    }
+  },
+  {
+    "id": "642db4baa8574e9f8979a19fe0c7a9e9",
+    "name": {
+      "zh-cn": "涉渊破岩锥",
+      "en-us": "Rift Trekker Rock Pick",
+      "ja-jp": "渡淵破岩錐",
+      "ko-kr": "심연을 건너는 자 암석 파쇄추",
+      "zh-tw": "涉淵破岩錐",
+      "ru-ru": "Скальный молоток «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/642db4baa8574e9f8979a19fe0c7a9e9.png"
+    }
+  },
+  {
+    "id": "670bbb23f3e4a00616d31e4a53d90a89",
+    "name": {
+      "zh-cn": "长息护手·壹型",
+      "en-us": "Eternal Xiranite Gloves T1",
+      "ja-jp": "流転ガントレットⅠ",
+      "ko-kr": "식양의 숨결 보호 장갑 · I",
+      "zh-tw": "長息護手·I",
+      "ru-ru": "Перчатки «Вечный ксиранит» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/670bbb23f3e4a00616d31e4a53d90a89.png"
+    }
+  },
+  {
+    "id": "703af6d70765d194ecc99da7e3a3a38a",
+    "name": {
+      "zh-cn": "碾骨小雕像·贰型",
+      "en-us": "Bonekrusha Figurine T2",
+      "ja-jp": "骨砕の小像Ⅱ",
+      "ko-kr": "본 크러셔 조각상 · II",
+      "zh-tw": "碾骨小雕像·II",
+      "ru-ru": "Костоломская фигурка К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/703af6d70765d194ecc99da7e3a3a38a.png"
+    }
+  },
+  {
+    "id": "726b18c814383e3354987bb2cdec4c76",
+    "name": {
+      "zh-cn": "潮涌手甲",
+      "en-us": "Tide Surge Gauntlets",
+      "ja-jp": "満潮ガントレット",
+      "ko-kr": "조류의 물결 금속 장갑",
+      "zh-tw": "潮湧手甲",
+      "ru-ru": "Рукавицы «Натиск прилива»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/726b18c814383e3354987bb2cdec4c76.png"
+    }
+  },
+  {
+    "id": "798e8f1f5830e4e5b94bd82feedaed49",
+    "name": {
+      "zh-cn": "M.I.警用臂环",
+      "en-us": "MI Security Armband",
+      "ja-jp": "M.I.警備アームバンド",
+      "ko-kr": "M. I. 경찰용 암밴드",
+      "zh-tw": "M. I.警用臂環",
+      "ru-ru": "Повязка охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/798e8f1f5830e4e5b94bd82feedaed49.png"
+    }
+  },
+  {
+    "id": "808b91ae2210ae2ab2a823ad6fdb1817",
+    "name": {
+      "zh-cn": "矿场护甲",
+      "en-us": "Miner Armor",
+      "ja-jp": "鉱山防具",
+      "ko-kr": "광산 방어구",
+      "zh-tw": "礦場護甲",
+      "ru-ru": "Броня шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/808b91ae2210ae2ab2a823ad6fdb1817.png"
+    }
+  },
+  {
+    "id": "844e7b77cb039fce25a121462ce44aa9",
+    "name": {
+      "zh-cn": "M.I.警用罩衣·贰型",
+      "en-us": "MI Security Overalls T2",
+      "ja-jp": "M.I.警備マントⅡ",
+      "ko-kr": "M. I. 경찰용 망토 · II",
+      "zh-tw": "M. I.警用罩衣·II",
+      "ru-ru": "Комбинезон охраны «Мьешко» К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/844e7b77cb039fce25a121462ce44aa9.png"
+    }
+  },
+  {
+    "id": "849fd228243ab75f112f19674f0d5ead",
+    "name": {
+      "zh-cn": "天灾防护净芯",
+      "en-us": "Catastrophe Gauze Cartridge",
+      "ja-jp": "天災防護カートリッジ",
+      "ko-kr": "재앙 방호 정화 코어",
+      "zh-tw": "天災防護淨芯",
+      "ru-ru": "Марлевый картридж «Катастрофа»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/849fd228243ab75f112f19674f0d5ead.png"
+    }
+  },
+  {
+    "id": "857d93bacbb4a85bfa261f7fd3fc7398",
+    "name": {
+      "zh-cn": "清波手甲",
+      "en-us": "Qingbo Gauntlets",
+      "ja-jp": "清波ガントレット",
+      "ko-kr": "청파 금속 장갑",
+      "zh-tw": "清波手甲",
+      "ru-ru": "Рукавицы «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/857d93bacbb4a85bfa261f7fd3fc7398.png"
+    }
+  },
+  {
+    "id": "868d8d00d0ef9cd7d5f3d10e29588538",
+    "name": {
+      "zh-cn": "拓荒护甲·贰型",
+      "en-us": "Frontiers Armor T2",
+      "ja-jp": "パイオニア防具Ⅱ",
+      "ko-kr": "개척자 방어구 · II",
+      "zh-tw": "拓荒護甲·II",
+      "ru-ru": "Броня «Колонист» К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/868d8d00d0ef9cd7d5f3d10e29588538.png"
+    }
+  },
+  {
+    "id": "919d7a8832ebf22b8ebf760ff2f4a269",
+    "name": {
+      "zh-cn": "涉渊钢甲",
+      "en-us": "Rift Trekker Steel Armor",
+      "ja-jp": "渡淵鋼製防具",
+      "ko-kr": "심연을 건너는 자 강철 방어구",
+      "zh-tw": "涉淵鋼甲",
+      "ru-ru": "Стальная броня «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/919d7a8832ebf22b8ebf760ff2f4a269.png"
+    }
+  },
+  {
+    "id": "944ff5140f7bf9143ef29ab9e7c7ac5f",
+    "name": {
+      "zh-cn": "M.I.警用瞄具·壹型",
+      "en-us": "MI Security Scope T1",
+      "ja-jp": "M.I.警備照準器Ⅰ",
+      "ko-kr": "M. I. 경찰용 조준기 · I",
+      "zh-tw": "M. I.警用瞄具·I",
+      "ru-ru": "Прицел охраны «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/944ff5140f7bf9143ef29ab9e7c7ac5f.png"
+    }
+  },
+  {
+    "id": "979de6239019e5e798fd749e539ae778",
+    "name": {
+      "zh-cn": "脉冲式干扰服",
+      "en-us": "Pulser Labs Disruptor Suit",
+      "ja-jp": "パルス式妨害服",
+      "ko-kr": "펄스식 교란 방어구",
+      "zh-tw": "脈衝式干擾服",
+      "ru-ru": "Дестабилизирующие доспехи «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/979de6239019e5e798fd749e539ae778.png"
+    }
+  },
+  {
+    "id": "990aaae4b42315cd1a20d3b5d4972cbd",
+    "name": {
+      "zh-cn": "集成实训供能栓",
+      "en-us": "AIC Fieldwork Power Bank",
+      "ja-jp": "集成訓練電力プラグ",
+      "ko-kr": "통합 실전 훈련 동력 공급 장치",
+      "zh-tw": "集成實訓供能栓",
+      "ru-ru": "Аккумулятор «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/990aaae4b42315cd1a20d3b5d4972cbd.png"
+    }
+  },
+  {
+    "id": "0990db3830361a0d0d7c35c1f01ad5ed",
+    "name": {
+      "zh-cn": "重装信使手套·贰型",
+      "en-us": "Armored MSGR Gloves T2",
+      "ja-jp": "重装トランスポーターグローブⅡ",
+      "ko-kr": "중장갑 전달자 장갑 · II",
+      "zh-tw": "重裝信使手套·II",
+      "ru-ru": "Перчатки гонца-воина К2"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/0990db3830361a0d0d7c35c1f01ad5ed.png"
+    }
+  },
+  {
+    "id": "1322ebaea3320a3e3eea00fd49ccac38",
+    "name": {
+      "zh-cn": "集成实训刃装护手",
+      "en-us": "AIC Fieldwork CQB Gloves",
+      "ja-jp": "集成訓練剣術プロテクター",
+      "ko-kr": "통합 실전 훈련 도검형 보호 장갑",
+      "zh-tw": "集成實訓刃裝護手",
+      "ru-ru": "Перчатки для ближнего боя «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1322ebaea3320a3e3eea00fd49ccac38.png"
+    }
+  },
+  {
+    "id": "01738a26d26c5ac01b50431481a55981",
+    "name": {
+      "zh-cn": "生物辅助重甲",
+      "en-us": "LYNX Heavy Armor",
+      "ja-jp": "生物補助重防具",
+      "ko-kr": "생체 보조 중갑",
+      "zh-tw": "生物輔助重甲",
+      "ru-ru": "Тяжелая броня «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/01738a26d26c5ac01b50431481a55981.png"
+    }
+  },
+  {
+    "id": "1893c8778c79243b4d242b65f512a02b",
+    "name": {
+      "zh-cn": "蚀电屏蔽背心·壹型",
+      "en-us": "Mordvolt Insulation Vest T1",
+      "ja-jp": "蝕電遮断ベストⅠ",
+      "ko-kr": "침식 차단 조끼 · I",
+      "zh-tw": "蝕電絕緣背心·I",
+      "ru-ru": "Изолированный жилет «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/1893c8778c79243b4d242b65f512a02b.png"
+    }
+  },
+  {
+    "id": "2808c6dc26fbe25dfe4db084f3c24427",
+    "name": {
+      "zh-cn": "拓荒纤维手套·壹型",
+      "en-us": "Frontiers Fiber Gloves T1",
+      "ja-jp": "パイオニア繊維グローブⅠ",
+      "ko-kr": "개척자 섬유 장갑 · I",
+      "zh-tw": "拓荒纖維手套·I",
+      "ru-ru": "Волоконные перчатки «Колонист» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/2808c6dc26fbe25dfe4db084f3c24427.png"
+    }
+  },
+  {
+    "id": "3202ce1692b5733250a5ffbf875a0e8e",
+    "name": {
+      "zh-cn": "集成实训医疗护手",
+      "en-us": "AIC Fieldwork Medic Gloves",
+      "ja-jp": "集成訓練医療プロテクター",
+      "ko-kr": "통합 실전 훈련 의료 보호 장갑",
+      "zh-tw": "集成實訓醫療護手",
+      "ru-ru": "Медицинские перчатки «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3202ce1692b5733250a5ffbf875a0e8e.png"
+    }
+  },
+  {
+    "id": "3260ea16f4233487055f91ce85cc7b11",
+    "name": {
+      "zh-cn": "M.I.警用手套",
+      "en-us": "MI Security Gloves",
+      "ja-jp": "M.I.警備グローブ",
+      "ko-kr": "M. I. 경찰용 장갑",
+      "zh-tw": "M. I.警用手套",
+      "ru-ru": "Перчатки охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3260ea16f4233487055f91ce85cc7b11.png"
+    }
+  },
+  {
+    "id": "3431bc68d3272eab1c8d0d45ea4aa7b5",
+    "name": {
+      "zh-cn": "阿伯莉轻甲·壹型",
+      "en-us": "Aburrey Light Armor T1",
+      "ja-jp": "アブリー軽防具Ⅰ",
+      "ko-kr": "아부레이 경갑 · I",
+      "zh-tw": "阿伯莉輕甲·I",
+      "ru-ru": "Легкая броня «Эберрей» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3431bc68d3272eab1c8d0d45ea4aa7b5.png"
+    }
+  },
+  {
+    "id": "3638bb4373577703dbff3677f5a4c2b1",
+    "name": {
+      "zh-cn": "生物辅助接驳器·贰型",
+      "en-us": "LYNX Connector T2",
+      "ja-jp": "生物補助コンタクタⅡ",
+      "ko-kr": "생체 보조 접속기 · II",
+      "zh-tw": "生物輔助接駁器·II",
+      "ru-ru": "Коннектор «Рысь» К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/3638bb4373577703dbff3677f5a4c2b1.png"
+    }
+  },
+  {
+    "id": "4371f58d02292be2e4e78b5ddd9bf7c3",
+    "name": {
+      "zh-cn": "碾骨面具·壹型",
+      "en-us": "Bonekrusha Mask T1",
+      "ja-jp": "骨砕のマスクⅠ",
+      "ko-kr": "본 크러셔 마스크 · I",
+      "zh-tw": "碾骨面具·I",
+      "ru-ru": "Костоломская маска К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4371f58d02292be2e4e78b5ddd9bf7c3.png"
+    }
+  },
+  {
+    "id": "4829a22e99ec40d7998bff395dc41abd",
+    "name": {
+      "zh-cn": "长息测距仪",
+      "en-us": "Eternal Xiranite Rangefinder",
+      "ja-jp": "流転レンジファインダー",
+      "ko-kr": "식양의 숨결 거리 측정기",
+      "zh-tw": "長息測距儀",
+      "ru-ru": "Дальномер «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4829a22e99ec40d7998bff395dc41abd.png"
+    }
+  },
+  {
+    "id": "5153a07201e303d1f7c8a6a84f6f5f22",
+    "name": {
+      "zh-cn": "巡行信使陀螺·壹型",
+      "en-us": "Roving MSGR Gyro T1",
+      "ja-jp": "遍歴トランスポーターのスピナーⅠ",
+      "ko-kr": "순행 전달자 팽이 · I",
+      "zh-tw": "巡行信使陀螺·I",
+      "ru-ru": "Спиннер гонца-странника К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/5153a07201e303d1f7c8a6a84f6f5f22.png"
+    }
+  },
+  {
+    "id": "7123c178eed7340a4560db6ebe659ed8",
+    "name": {
+      "zh-cn": "点剑微型滤芯",
+      "en-us": "Swordmancer Micro Filter",
+      "ja-jp": "宏山点剣小型フィルター",
+      "ko-kr": "검술사 초소형 필터",
+      "zh-tw": "點劍微型濾芯",
+      "ru-ru": "Микрофильтр «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7123c178eed7340a4560db6ebe659ed8.png"
+    }
+  },
+  {
+    "id": "7744eff452c43e6182e9b2a11b207a95",
+    "name": {
+      "zh-cn": "简易护服",
+      "en-us": "Basic PPE",
+      "ja-jp": "簡易防護服",
+      "ko-kr": "간편 방호복",
+      "zh-tw": "簡易護服",
+      "ru-ru": "Базовое СИЗ"
+    },
+    "rarity": "equip_rarity_1",
+    "level": "equip_level_10",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/7744eff452c43e6182e9b2a11b207a95.png"
+    }
+  },
+  {
+    "id": "8101c03041455daf17782228fc3050fb",
+    "name": {
+      "zh-cn": "矿场手套",
+      "en-us": "Miner Gloves",
+      "ja-jp": "鉱山作業用グローブ",
+      "ko-kr": "광산 장갑",
+      "zh-tw": "礦場手套",
+      "ru-ru": "Перчатки шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8101c03041455daf17782228fc3050fb.png"
+    }
+  },
+  {
+    "id": "8317e84ee9e52a3b29565edd0f8c1b7a",
+    "name": {
+      "zh-cn": "纾难护手",
+      "en-us": "Redeemer Gloves",
+      "ja-jp": "救国プロテクター",
+      "ko-kr": "위기 탈출 보호 장갑",
+      "zh-tw": "紓難護手",
+      "ru-ru": "Перчатки «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8317e84ee9e52a3b29565edd0f8c1b7a.png"
+    }
+  },
+  {
+    "id": "8728d1d6a3205cabde33016e2960d4b5",
+    "name": {
+      "zh-cn": "纾难印章",
+      "en-us": "Redeemer Seal",
+      "ja-jp": "救国印章",
+      "ko-kr": "위기 탈출 도장",
+      "zh-tw": "紓難印章",
+      "ru-ru": "Печать «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8728d1d6a3205cabde33016e2960d4b5.png"
+    }
+  },
+  {
+    "id": "9719d17e4d90a6a9ddf25699cf06fc0b",
+    "name": {
+      "zh-cn": "重装信使手电·壹型",
+      "en-us": "Armored MSGR Flashlight T1",
+      "ja-jp": "重装トランスポーターライトⅠ",
+      "ko-kr": "중장갑 전달자 손전등 · I",
+      "zh-tw": "重裝信使手電筒·I",
+      "ru-ru": "Фонарик гонца-воина К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9719d17e4d90a6a9ddf25699cf06fc0b.png"
+    }
+  },
+  {
+    "id": "18470bcd21aca66b29bea1b8e993e757",
+    "name": {
+      "zh-cn": "集成实训手套",
+      "en-us": "AIC Fieldwork Gloves",
+      "ja-jp": "集成訓練グローブ",
+      "ko-kr": "통합 실전 훈련 장갑",
+      "zh-tw": "集成實訓手套",
+      "ru-ru": "Перчатки «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/18470bcd21aca66b29bea1b8e993e757.png"
+    }
+  },
+  {
+    "id": "37438e7fe2c1cc5eb08907bada3d271d",
+    "name": {
+      "zh-cn": "M.I.警用瞄具",
+      "en-us": "MI Security Scope",
+      "ja-jp": "M.I.警備照準器",
+      "ko-kr": "M. I. 경찰용 조준기",
+      "zh-tw": "M. I.警用瞄具",
+      "ru-ru": "Прицел охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/37438e7fe2c1cc5eb08907bada3d271d.png"
+    }
+  },
+  {
+    "id": "40858fb39073f69489f60b3881b63cfb",
+    "name": {
+      "zh-cn": "重装信使夹克",
+      "en-us": "Armored MSGR Jacket",
+      "ja-jp": "重装トランスポータージャケット",
+      "ko-kr": "중장갑 전달자 재킷",
+      "zh-tw": "重裝信使夾克",
+      "ru-ru": "Куртка гонца-воина"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/40858fb39073f69489f60b3881b63cfb.png"
+    }
+  },
+  {
+    "id": "44459ffd681119be6369d7522f752122",
+    "name": {
+      "zh-cn": "蚀电屏蔽背心",
+      "en-us": "Mordvolt Insulation Vest",
+      "ja-jp": "蝕電遮断ベスト",
+      "ko-kr": "침식 차단 조끼",
+      "zh-tw": "蝕電絕緣背心",
+      "ru-ru": "Изолированный жилет «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/44459ffd681119be6369d7522f752122.png"
+    }
+  },
+  {
+    "id": "60057c51c36683c49d78e01dfd32de2c",
+    "name": {
+      "zh-cn": "矿场传动轮·壹型",
+      "en-us": "Miner Drive Wheel T1",
+      "ja-jp": "鉱山伝動装置Ⅰ",
+      "ko-kr": "광산 전동기 · I",
+      "zh-tw": "礦場傳動輪·I",
+      "ru-ru": "Двигатель шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/60057c51c36683c49d78e01dfd32de2c.png"
+    }
+  },
+  {
+    "id": "67246c60775d808741daa27fb8f2f4bd",
+    "name": {
+      "zh-cn": "蚀电防护电池·壹型",
+      "en-us": "Mordvolt Resistant Battery T1",
+      "ja-jp": "蝕電防護バッテリーⅠ",
+      "ko-kr": "침식 방호 배터리 · I",
+      "zh-tw": "蝕電防護電池·I",
+      "ru-ru": "Резистентная батарея «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/67246c60775d808741daa27fb8f2f4bd.png"
+    }
+  },
+  {
+    "id": "70920d5d354954e61bac9de0320b730d",
+    "name": {
+      "zh-cn": "重装信使夹克·壹型",
+      "en-us": "Armored MSGR Jacket T1",
+      "ja-jp": "重装トランスポータージャケットⅠ",
+      "ko-kr": "중장갑 전달자 재킷 · I",
+      "zh-tw": "重裝信使夾克·I",
+      "ru-ru": "Куртка гонца-воина К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/70920d5d354954e61bac9de0320b730d.png"
+    }
+  },
+  {
+    "id": "79239f988ff334c02c720bce2e98469a",
+    "name": {
+      "zh-cn": "长息轻护甲·壹型",
+      "en-us": "Eternal Xiranite Light Armor T1",
+      "ja-jp": "流転軽防具Ⅰ",
+      "ko-kr": "식양의 숨결 경량 방어구 · I",
+      "zh-tw": "長息輕護甲·I",
+      "ru-ru": "Легкая броня «Вечный ксиранит» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/79239f988ff334c02c720bce2e98469a.png"
+    }
+  },
+  {
+    "id": "88358f11706ce1f24e0110de3c668b3c",
+    "name": {
+      "zh-cn": "清波护手",
+      "en-us": "Qingbo Gloves",
+      "ja-jp": "清波プロテクター",
+      "ko-kr": "청파 보호 장갑",
+      "zh-tw": "清波護手",
+      "ru-ru": "Перчатки «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/88358f11706ce1f24e0110de3c668b3c.png"
+    }
+  },
+  {
+    "id": "92823d9ed18ac9ee5b5e47a4a9d36e7e",
+    "name": {
+      "zh-cn": "拓荒通信器·壹型",
+      "en-us": "Frontiers Comm T1",
+      "ja-jp": "パイオニア通信機Ⅰ",
+      "ko-kr": "개척자 통신기 · I",
+      "zh-tw": "拓荒通訊器·I",
+      "ru-ru": "Рация «Колонист» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/92823d9ed18ac9ee5b5e47a4a9d36e7e.png"
+    }
+  },
+  {
+    "id": "305933fe9af07bcf946e10d7bb8784a7",
+    "name": {
+      "zh-cn": "生物辅助接驳器·壹型",
+      "en-us": "LYNX Connector T1",
+      "ja-jp": "生物補助コンタクタⅠ",
+      "ko-kr": "생체 보조 접속기 · I",
+      "zh-tw": "生物輔助接駁器·I",
+      "ru-ru": "Коннектор «Рысь» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/305933fe9af07bcf946e10d7bb8784a7.png"
+    }
+  },
+  {
+    "id": "376381c49a9f68d868eddaae95cc564d",
+    "name": {
+      "zh-cn": "碾骨重护甲·贰型",
+      "en-us": "Bonekrusha Heavy Armor T2",
+      "ja-jp": "骨砕の重防具Ⅱ",
+      "ko-kr": "본 크러셔 중갑 방어구 · II",
+      "zh-tw": "碾骨重護甲·II",
+      "ru-ru": "Костоломская тяжелая броня К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/376381c49a9f68d868eddaae95cc564d.png"
+    }
+  },
+  {
+    "id": "425231dd1c4a5fdbda89bf48103be863",
+    "name": {
+      "zh-cn": "矿场护腕",
+      "en-us": "Miner Wrists",
+      "ja-jp": "鉱山籠手",
+      "ko-kr": "광산 장갑(손목)",
+      "zh-tw": "礦場護腕",
+      "ru-ru": "Краги шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/425231dd1c4a5fdbda89bf48103be863.png"
+    }
+  },
+  {
+    "id": "458838db027f0ff4042918e728180e5c",
+    "name": {
+      "zh-cn": "拓荒分析仪",
+      "en-us": "Frontiers Analyzer",
+      "ja-jp": "パイオニア分析装置",
+      "ko-kr": "개척자 분석 장치",
+      "zh-tw": "拓荒分析儀",
+      "ru-ru": "Анализатор «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/458838db027f0ff4042918e728180e5c.png"
+    }
+  },
+  {
+    "id": "778332d22b79e9fd7b459306e8ea7b73",
+    "name": {
+      "zh-cn": "矿场手甲",
+      "en-us": "Miner Gauntlets",
+      "ja-jp": "鉱山ガントレット",
+      "ko-kr": "광산 금속 장갑",
+      "zh-tw": "礦場手甲",
+      "ru-ru": "Рукавицы шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_20",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/778332d22b79e9fd7b459306e8ea7b73.png"
+    }
+  },
+  {
+    "id": "881105de64a6790526c0f2a0f3877381",
+    "name": {
+      "zh-cn": "长息重手甲",
+      "en-us": "Eternal Xiranite HVY Gauntlets",
+      "ja-jp": "流転ヘビーガントレット",
+      "ko-kr": "식양의 숨결 중형 금속 장갑",
+      "zh-tw": "長息重手甲",
+      "ru-ru": "Тяжелые рукавицы «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/881105de64a6790526c0f2a0f3877381.png"
+    }
+  },
+  {
+    "id": "973244cb4e32bb2122f1b31e1930ed93",
+    "name": {
+      "zh-cn": "M.I.警用手环·壹型",
+      "en-us": "MI Security Hands PPE T1",
+      "ja-jp": "M.I.警備ブレスレットⅠ",
+      "ko-kr": "M. I. 경찰용 장갑(팔찌) · I",
+      "zh-tw": "M. I.警用手環·I",
+      "ru-ru": "Прочное СИЗ для рук «Мьешко» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/973244cb4e32bb2122f1b31e1930ed93.png"
+    }
+  },
+  {
+    "id": "4616080a02fd1181791671b5f394ff58",
+    "name": {
+      "zh-cn": "动火用手甲",
+      "en-us": "Hot Work Gauntlets",
+      "ja-jp": "火山用ガントレット",
+      "ko-kr": "열 작업용 금속 장갑",
+      "zh-tw": "動火用手甲",
+      "ru-ru": "Рукавицы «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/4616080a02fd1181791671b5f394ff58.png"
+    }
+  },
+  {
+    "id": "8640830ac695305d8f4cf6e396e817f6",
+    "name": {
+      "zh-cn": "壤流护手",
+      "en-us": "Xiranflow Gloves",
+      "ja-jp": "壌流プロテクター",
+      "ko-kr": "식양의 흐름 보호 장갑",
+      "zh-tw": "壤流護手",
+      "ru-ru": "Перчатки «Ксиранад»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/8640830ac695305d8f4cf6e396e817f6.png"
+    }
+  },
+  {
+    "id": "9922025fc406f9781a5842ca2f1f7a9c",
+    "name": {
+      "zh-cn": "涉渊轻甲",
+      "en-us": "Rift Trekker Light Armor",
+      "ja-jp": "渡淵軽防具",
+      "ko-kr": "심연을 건너는 자 경갑",
+      "zh-tw": "涉淵輕甲",
+      "ru-ru": "Легкая броня «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/9922025fc406f9781a5842ca2f1f7a9c.png"
+    }
+  },
+  {
+    "id": "81126747d63b00254616f265e02674d0",
+    "name": {
+      "zh-cn": "长息重护板",
+      "en-us": "Eternal Xiranite Heavy Slab",
+      "ja-jp": "流転重量プレート",
+      "ko-kr": "식양의 숨결 중보호판",
+      "zh-tw": "長息重護板",
+      "ru-ru": "Тяжелая пластина «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/81126747d63b00254616f265e02674d0.png"
+    }
+  },
+  {
+    "id": "083239701ea91c03cdc19996ffa40582",
+    "name": {
+      "zh-cn": "重装信使手套",
+      "en-us": "Armored MSGR Gloves",
+      "ja-jp": "重装トランスポーターグローブ",
+      "ko-kr": "중장갑 전달자 장갑",
+      "zh-tw": "重裝信使手套",
+      "ru-ru": "Перчатки гонца-воина"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/083239701ea91c03cdc19996ffa40582.png"
+    }
+  },
+  {
+    "id": "86093336f719791d837e8f1f4dd683e4",
+    "name": {
+      "zh-cn": "矿场滤尘衣",
+      "en-us": "Miner Cleansuit",
+      "ja-jp": "鉱山保護服",
+      "ko-kr": "광산 방진복",
+      "zh-tw": "礦場濾塵衣",
+      "ru-ru": "Защитный костюм шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/86093336f719791d837e8f1f4dd683e4.png"
+    }
+  },
+  {
+    "id": "249665037aca8a51964fdfe01d482601",
+    "name": {
+      "zh-cn": "50式应龙护手·壹型",
+      "en-us": "Type 50 Yinglung Gloves T1",
+      "ja-jp": "50式応龍プロテクターⅠ",
+      "ko-kr": "응룡 50식 보호 장갑 · I",
+      "zh-tw": "50式應龍護手·I",
+      "ru-ru": "Перчатки «Инлун-50» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/249665037aca8a51964fdfe01d482601.png"
+    }
+  },
+  {
+    "id": "857468174cd9b3c21ba3ef4e93727088",
+    "name": {
+      "zh-cn": "拓荒多层钢板",
+      "en-us": "Frontiers Composite RHA",
+      "ja-jp": "パイオニア多層鋼板",
+      "ko-kr": "개척자 다층 강철판",
+      "zh-tw": "拓荒多層鋼板",
+      "ru-ru": "Композитная бронепанель «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/857468174cd9b3c21ba3ef4e93727088.png"
+    }
+  },
+  {
+    "id": "a3f724e282d338643fa5f715db51f7fe",
+    "name": {
+      "zh-cn": "点剑战术手甲·壹型",
+      "en-us": "Swordmancer TAC Gauntlets T1",
+      "ja-jp": "宏山点剣ガントレットⅠ",
+      "ko-kr": "검술사 전술 금속 장갑 · I",
+      "zh-tw": "點劍戰術手甲·I",
+      "ru-ru": "Тактические рукавицы «Мастер меча» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a3f724e282d338643fa5f715db51f7fe.png"
+    }
+  },
+  {
+    "id": "a6f08b0e3c3dc2441663f56e24e88da8",
+    "name": {
+      "zh-cn": "险关通信器",
+      "en-us": "Deep Rampart Comms",
+      "ja-jp": "天険通信機",
+      "ko-kr": "관문 통신기",
+      "zh-tw": "險關通訊器",
+      "ru-ru": "Система связи «Далекий бастион»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a6f08b0e3c3dc2441663f56e24e88da8.png"
+    }
+  },
+  {
+    "id": "a68f7dd97eb011855a424b022da9b6d2",
+    "name": {
+      "zh-cn": "拓荒纤维手套",
+      "en-us": "Frontiers Fiber Gloves",
+      "ja-jp": "パイオニア繊維グローブ",
+      "ko-kr": "개척자 섬유 장갑",
+      "zh-tw": "拓荒纖維手套",
+      "ru-ru": "Волоконные перчатки «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a68f7dd97eb011855a424b022da9b6d2.png"
+    }
+  },
+  {
+    "id": "a77ddd280aac287661181963a2a88852",
+    "name": {
+      "zh-cn": "碾骨腕带",
+      "en-us": "Bonekrusha Wristband",
+      "ja-jp": "骨砕のグローブ",
+      "ko-kr": "본 크러셔 장갑(손목)",
+      "zh-tw": "碾骨腕帶",
+      "ru-ru": "Костоломские краги"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a77ddd280aac287661181963a2a88852.png"
+    }
+  },
+  {
+    "id": "a85f4600c0ceda76de17c9441e79a604",
+    "name": {
+      "zh-cn": "点剑战术手甲",
+      "en-us": "Swordmancer TAC Gauntlets",
+      "ja-jp": "宏山点剣ガントレット",
+      "ko-kr": "검술사 전술 금속 장갑",
+      "zh-tw": "點劍戰術手甲",
+      "ru-ru": "Тактические рукавицы «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a85f4600c0ceda76de17c9441e79a604.png"
+    }
+  },
+  {
+    "id": "a5106fe00d3ce9233b47865b9e9adc6e",
+    "name": {
+      "zh-cn": "蚀电防护背心·壹型",
+      "en-us": "Mordvolt Resistant Vest T1",
+      "ja-jp": "蝕電防護ベストⅠ",
+      "ko-kr": "침식 방호 조끼 · I",
+      "zh-tw": "蝕電防護背心·I",
+      "ru-ru": "Резистентный жилет «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a5106fe00d3ce9233b47865b9e9adc6e.png"
+    }
+  },
+  {
+    "id": "a5210cd5a3bf8b29f74138e01f53b65a",
+    "name": {
+      "zh-cn": "矿场手套·壹型",
+      "en-us": "Miner Gloves T1",
+      "ja-jp": "鉱山作業用グローブⅠ",
+      "ko-kr": "광산 장갑 · I",
+      "zh-tw": "礦場手套·I",
+      "ru-ru": "Перчатки шахтера К1"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a5210cd5a3bf8b29f74138e01f53b65a.png"
+    }
+  },
+  {
+    "id": "a55139f30ba3058fb750aaf61062f9a7",
+    "name": {
+      "zh-cn": "拓荒供氧栓",
+      "en-us": "Frontiers O2 Tube",
+      "ja-jp": "パイオニアガス供給装置",
+      "ko-kr": "개척자 산소 공급 장치",
+      "zh-tw": "拓荒供氧栓",
+      "ru-ru": "Кислородный баллон пограничья"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/a55139f30ba3058fb750aaf61062f9a7.png"
+    }
+  },
+  {
+    "id": "aa7bee68526f4f5b1669ccac1c3c19dc",
+    "name": {
+      "zh-cn": "碾骨面具·贰型",
+      "en-us": "Bonekrusha Mask T2",
+      "ja-jp": "骨砕のマスクⅡ",
+      "ko-kr": "본 크러셔 마스크 · II",
+      "zh-tw": "碾骨面具·II",
+      "ru-ru": "Костоломская маска К2"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/aa7bee68526f4f5b1669ccac1c3c19dc.png"
+    }
+  },
+  {
+    "id": "ac69556f564173bb976d54704690779f",
+    "name": {
+      "zh-cn": "巡行信使手电·贰型",
+      "en-us": "Roving MSGR Flashlight T2",
+      "ja-jp": "遍歴トランスポーターライトⅡ",
+      "ko-kr": "순행 전달자 손전등 · II",
+      "zh-tw": "巡行信使手電筒·II",
+      "ru-ru": "Фонарик гонца-странника К2"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ac69556f564173bb976d54704690779f.png"
+    }
+  },
+  {
+    "id": "ace1f1cf3894306f90425409cbafea43",
+    "name": {
+      "zh-cn": "50式应龙雷达·壹型",
+      "en-us": "Type 50 Yinglung Radar T1",
+      "ja-jp": "50式応龍レーダーⅠ",
+      "ko-kr": "응룡 50식 탐지기 · I",
+      "zh-tw": "50式應龍雷達·I",
+      "ru-ru": "Радар «Инлун-50» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ace1f1cf3894306f90425409cbafea43.png"
+    }
+  },
+  {
+    "id": "ad42316b1318a0a306ba83e28092ad78",
+    "name": {
+      "zh-cn": "清波定位仪",
+      "en-us": "Qingbo Positioning Kit",
+      "ja-jp": "清波探知器具",
+      "ko-kr": "청파 위치 지정기",
+      "zh-tw": "清波定位儀",
+      "ru-ru": "Локатор «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ad42316b1318a0a306ba83e28092ad78.png"
+    }
+  },
+  {
+    "id": "b0d2fce5afa4feb2a0d8265e43b34c5a",
+    "name": {
+      "zh-cn": "天灾防护重甲·壹型",
+      "en-us": "Catastrophe Heavy Armor T1",
+      "ja-jp": "天災防護重防具Ⅰ",
+      "ko-kr": "재앙 방호 중갑 · I",
+      "zh-tw": "天災防護重甲·I",
+      "ru-ru": "Тяжелая броня «Катастрофа» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b0d2fce5afa4feb2a0d8265e43b34c5a.png"
+    }
+  },
+  {
+    "id": "b11aa27f6870fc477de1c8f78467f6e3",
+    "name": {
+      "zh-cn": "纾难护甲",
+      "en-us": "Redeemer Armor",
+      "ja-jp": "救国防具",
+      "ko-kr": "위기 탈출 방어구",
+      "zh-tw": "紓難護甲",
+      "ru-ru": "Броня «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b11aa27f6870fc477de1c8f78467f6e3.png"
+    }
+  },
+  {
+    "id": "b70f8393c8d378b7441bb7bba2a98049",
+    "name": {
+      "zh-cn": "50式应龙重甲",
+      "en-us": "Type 50 Yinglung Heavy Armor",
+      "ja-jp": "50式応龍重防具",
+      "ko-kr": "응룡 50식 중갑",
+      "zh-tw": "50式應龍重甲",
+      "ru-ru": "Тяжелая броня «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b70f8393c8d378b7441bb7bba2a98049.png"
+    }
+  },
+  {
+    "id": "b83ff6bbdc384b117ffe6977cbf1992d",
+    "name": {
+      "zh-cn": "M.I.警用工具组",
+      "en-us": "MI Security Toolkit",
+      "ja-jp": "M.I.警備マルチツール",
+      "ko-kr": "M. I. 경찰용 다용도 공구",
+      "zh-tw": "M. I.警用工具組",
+      "ru-ru": "Мультитул охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b83ff6bbdc384b117ffe6977cbf1992d.png"
+    }
+  },
+  {
+    "id": "b96bfa72d11435cb214ef7cee71ca56b",
+    "name": {
+      "zh-cn": "巡行信使手电·壹型",
+      "en-us": "Roving MSGR Flashlight T1",
+      "ja-jp": "遍歴トランスポーターライトⅠ",
+      "ko-kr": "순행 전달자 손전등 · I",
+      "zh-tw": "巡行信使手電筒·I",
+      "ru-ru": "Фонарик гонца-странника К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b96bfa72d11435cb214ef7cee71ca56b.png"
+    }
+  },
+  {
+    "id": "b956b36b6b55d037c73c2a46796b59d6",
+    "name": {
+      "zh-cn": "天灾防护净芯·壹型",
+      "en-us": "Catastrophe Gauze Cartridge T1",
+      "ja-jp": "天災防護カートリッジⅠ",
+      "ko-kr": "재앙 방호 정화 코어 · I",
+      "zh-tw": "天災防護淨芯·I",
+      "ru-ru": "Марлевый картридж «Катастрофа» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b956b36b6b55d037c73c2a46796b59d6.png"
+    }
+  },
+  {
+    "id": "b2904af214f2a405a81ce2af600864c4",
+    "name": {
+      "zh-cn": "旧锋刺刃",
+      "en-us": "Grizzled Edge Push Knife",
+      "ja-jp": "旧鋒ナイフ",
+      "ko-kr": "고검의 잔향 단검",
+      "zh-tw": "舊鋒刺刃",
+      "ru-ru": "Тычковый нож «Потертое лезвие»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b2904af214f2a405a81ce2af600864c4.png"
+    }
+  },
+  {
+    "id": "b2070569eef84925420ae2fd2e343ab1",
+    "name": {
+      "zh-cn": "纾难手套",
+      "en-us": "Redeemer Hands",
+      "ja-jp": "救国グローブ",
+      "ko-kr": "위기 탈출 장갑",
+      "zh-tw": "紓難手套",
+      "ru-ru": "Краги «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/b2070569eef84925420ae2fd2e343ab1.png"
+    }
+  },
+  {
+    "id": "ba415a822c6be355ba55c3683ee25c09",
+    "name": {
+      "zh-cn": "巡行信使夹克",
+      "en-us": "Roving MSGR Jacket",
+      "ja-jp": "遍歴トランスポータージャケット",
+      "ko-kr": "순행 전달자 재킷",
+      "zh-tw": "巡行信使夾克",
+      "ru-ru": "Куртка гонца-странника"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ba415a822c6be355ba55c3683ee25c09.png"
+    }
+  },
+  {
+    "id": "ba938971acd7ab751c98072ad2676702",
+    "name": {
+      "zh-cn": "集成实训突袭护手",
+      "en-us": "AIC Fieldwork Assault Gloves",
+      "ja-jp": "集成訓練強襲プロテクター",
+      "ko-kr": "통합 실전 훈련 습격 보호 장갑",
+      "zh-tw": "集成實訓突襲護手",
+      "ru-ru": "Штурмовые перчатки «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ba938971acd7ab751c98072ad2676702.png"
+    }
+  },
+  {
+    "id": "bce3e8e1bc3412f9988950a82ad08c55",
+    "name": {
+      "zh-cn": "集成实训刃装护甲",
+      "en-us": "AIC Fieldwork CQB Armor",
+      "ja-jp": "集成訓練剣術防具",
+      "ko-kr": "통합 실전 훈련 도검형 방어구",
+      "zh-tw": "集成實訓刃裝護甲",
+      "ru-ru": "Броня для ближнего боя «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/bce3e8e1bc3412f9988950a82ad08c55.png"
+    }
+  },
+  {
+    "id": "bd3876381c3032bd16592c08af475f01",
+    "name": {
+      "zh-cn": "重装信使陀螺·壹型",
+      "en-us": "Armored MSGR Gyro T1",
+      "ja-jp": "重装トランスポーターのスピナーⅠ",
+      "ko-kr": "중장갑 전달자 팽이 · I",
+      "zh-tw": "重裝信使陀螺·I",
+      "ru-ru": "Спиннер гонца-воина К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/bd3876381c3032bd16592c08af475f01.png"
+    }
+  },
+  {
+    "id": "bde8e3c03a93450331f75d87b0405360",
+    "name": {
+      "zh-cn": "50式应龙轻甲",
+      "en-us": "Type 50 Yinglung Light Armor",
+      "ja-jp": "50式応龍軽防具",
+      "ko-kr": "응룡 50식 경갑",
+      "zh-tw": "50式應龍輕甲",
+      "ru-ru": "Легкая броня «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/bde8e3c03a93450331f75d87b0405360.png"
+    }
+  },
+  {
+    "id": "bed2940c405982879d228edf0141c662",
+    "name": {
+      "zh-cn": "集成实训胸甲",
+      "en-us": "AIC Fieldwork Vest",
+      "ja-jp": "集成訓練ベスト",
+      "ko-kr": "통합 실전 훈련 흉갑",
+      "zh-tw": "集成實訓胸甲",
+      "ru-ru": "Жилет «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/bed2940c405982879d228edf0141c662.png"
+    }
+  },
+  {
+    "id": "c1cce8846d4bbc5ab2a850609f7ec332",
+    "name": {
+      "zh-cn": "蚀电屏蔽背心·贰型",
+      "en-us": "Mordvolt Insulation Vest T2",
+      "ja-jp": "蝕電遮断ベストⅡ",
+      "ko-kr": "침식 차단 조끼 · II",
+      "zh-tw": "蝕電絕緣背心·II",
+      "ru-ru": "Изолированный жилет «Мортвольт» К2"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c1cce8846d4bbc5ab2a850609f7ec332.png"
+    }
+  },
+  {
+    "id": "c1d70179fe348c767dc7c01fd4fbcffc",
+    "name": {
+      "zh-cn": "集成化重甲",
+      "en-us": "AIC Heavy Armor",
+      "ja-jp": "集成重防具",
+      "ko-kr": "통합형 중갑",
+      "zh-tw": "整合化重甲",
+      "ru-ru": "Тяжелая броня АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c1d70179fe348c767dc7c01fd4fbcffc.png"
+    }
+  },
+  {
+    "id": "c2b79947e51ae4da9c021636296d4e88",
+    "name": {
+      "zh-cn": "涉渊手套",
+      "en-us": "Rift Trekker Hands",
+      "ja-jp": "渡淵グローブ",
+      "ko-kr": "심연을 건너는 자 장갑",
+      "zh-tw": "涉淵手套",
+      "ru-ru": "Краги «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c2b79947e51ae4da9c021636296d4e88.png"
+    }
+  },
+  {
+    "id": "c7ed9cdf4f3141e8eb221dff7e186b36",
+    "name": {
+      "zh-cn": "拓荒耐蚀手套",
+      "en-us": "Frontiers Blight RES Gloves",
+      "ja-jp": "パイオニア耐蝕グローブ",
+      "ko-kr": "개척자 내부식성 장갑",
+      "zh-tw": "拓荒耐蝕手套",
+      "ru-ru": "Антиморовые перчатки «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c7ed9cdf4f3141e8eb221dff7e186b36.png"
+    }
+  },
+  {
+    "id": "c38f804ecb69f4786a17e2f2b5fd225e",
+    "name": {
+      "zh-cn": "旧锋手甲",
+      "en-us": "Grizzled Edge Gauntlets",
+      "ja-jp": "旧鋒ガントレット",
+      "ko-kr": "고검의 잔향 금속 장갑",
+      "zh-tw": "舊鋒手甲",
+      "ru-ru": "Рукавицы «Потертое лезвие»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c38f804ecb69f4786a17e2f2b5fd225e.png"
+    }
+  },
+  {
+    "id": "c56d062852cdf07b331f6f1c0ce6904b",
+    "name": {
+      "zh-cn": "天灾防护手套",
+      "en-us": "Catastrophe Gloves",
+      "ja-jp": "天災防護グローブ",
+      "ko-kr": "재앙 방호 장갑",
+      "zh-tw": "天災防護手套",
+      "ru-ru": "Перчатки «Катастрофа»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c56d062852cdf07b331f6f1c0ce6904b.png"
+    }
+  },
+  {
+    "id": "c58ebc8ebbed9cff3a4d775002dcd884",
+    "name": {
+      "zh-cn": "蚀电防护手套·壹型",
+      "en-us": "Mordvolt Resistant Gloves T1",
+      "ja-jp": "蝕電防護グローブⅠ",
+      "ko-kr": "침식 방호 장갑 · I",
+      "zh-tw": "蝕電防護手套·I",
+      "ru-ru": "Резистентные перчатки «Мортвольт» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c58ebc8ebbed9cff3a4d775002dcd884.png"
+    }
+  },
+  {
+    "id": "c91c1ea30fe560c7677515beb9c97234",
+    "name": {
+      "zh-cn": "拓荒压合板",
+      "en-us": "Frontiers Compressed Slab",
+      "ja-jp": "パイオニア積層板",
+      "ko-kr": "개척자 압착판",
+      "zh-tw": "拓荒壓合板",
+      "ru-ru": "Прессованная пластина «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c91c1ea30fe560c7677515beb9c97234.png"
+    }
+  },
+  {
+    "id": "c8944ecb8e14f0dc10aea17415b182b0",
+    "name": {
+      "zh-cn": "碾骨披巾",
+      "en-us": "Bonekrusha Poncho",
+      "ja-jp": "骨砕のマント",
+      "ko-kr": "본 크러셔 머플러",
+      "zh-tw": "碾骨披巾",
+      "ru-ru": "Костоломское пончо"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c8944ecb8e14f0dc10aea17415b182b0.png"
+    }
+  },
+  {
+    "id": "c299343dfce274d9008f0cb85eee8a37",
+    "name": {
+      "zh-cn": "集成化陶瓷板",
+      "en-us": "AIC Ceramic Plate",
+      "ja-jp": "集成セラミック板",
+      "ko-kr": "통합형 세라믹판",
+      "zh-tw": "整合化陶瓷板",
+      "ru-ru": "Керамическая пластина АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c299343dfce274d9008f0cb85eee8a37.png"
+    }
+  },
+  {
+    "id": "c9895525305fa4392ff93ad1813af8d2",
+    "name": {
+      "zh-cn": "集成实训照明器",
+      "en-us": "AIC Fieldwork Flashlight",
+      "ja-jp": "集成訓練ライト",
+      "ko-kr": "통합 실전 훈련 조명 장치",
+      "zh-tw": "集成實訓照明器",
+      "ru-ru": "Фонарик «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/c9895525305fa4392ff93ad1813af8d2.png"
+    }
+  },
+  {
+    "id": "ca0eab13c8ee9b786b3b9280c8fe9608",
+    "name": {
+      "zh-cn": "拓荒减重护甲",
+      "en-us": "Frontiers LITE Armor",
+      "ja-jp": "パイオニア軽量防具",
+      "ko-kr": "개척자 경량 방어구",
+      "zh-tw": "拓荒減重護甲",
+      "ru-ru": "Легкая броня «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ca0eab13c8ee9b786b3b9280c8fe9608.png"
+    }
+  },
+  {
+    "id": "caaec82b18ccba081ae8c46eb96879b0",
+    "name": {
+      "zh-cn": "蚀电防护电池",
+      "en-us": "Mordvolt Resistant Battery",
+      "ja-jp": "蝕電防護バッテリー",
+      "ko-kr": "침식 방호 배터리",
+      "zh-tw": "蝕電防護電池",
+      "ru-ru": "Резистентная батарея «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/caaec82b18ccba081ae8c46eb96879b0.png"
+    }
+  },
+  {
+    "id": "cc14da9a14dfa251e0a555d9861999ec",
+    "name": {
+      "zh-cn": "碾骨重护甲·壹型",
+      "en-us": "Bonekrusha Heavy Armor T1",
+      "ja-jp": "骨砕の重防具Ⅰ",
+      "ko-kr": "본 크러셔 중갑 방어구 · I",
+      "zh-tw": "碾骨重護甲·I",
+      "ru-ru": "Костоломская тяжелая броня К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/cc14da9a14dfa251e0a555d9861999ec.png"
+    }
+  },
+  {
+    "id": "cdd3ca4f751731ac97930a3f643f54a6",
+    "name": {
+      "zh-cn": "长息装甲",
+      "en-us": "Eternal Xiranite Armor",
+      "ja-jp": "流転マント",
+      "ko-kr": "식양의 숨결 경장갑",
+      "zh-tw": "長息裝甲",
+      "ru-ru": "Броня «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/cdd3ca4f751731ac97930a3f643f54a6.png"
+    }
+  },
+  {
+    "id": "ce8f7b7e1d11d9f5c037a3adcd053e88",
+    "name": {
+      "zh-cn": "集成实训突袭刺刃",
+      "en-us": "AIC Fieldwork Assault Push Knife",
+      "ja-jp": "集成訓練強襲ナイフ",
+      "ko-kr": "통합 실전 훈련 습격 단검",
+      "zh-tw": "集成實訓突襲刺刃",
+      "ru-ru": "Штурмовой тычковый нож «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ce8f7b7e1d11d9f5c037a3adcd053e88.png"
+    }
+  },
+  {
+    "id": "ce72c822f0140489d570d9d662c63e7c",
+    "name": {
+      "zh-cn": "涉渊护甲板",
+      "en-us": "Rift Trekker Armor Slab",
+      "ja-jp": "渡淵装甲板",
+      "ko-kr": "심연을 건너는 자 방탄 방어구",
+      "zh-tw": "涉淵護甲板",
+      "ru-ru": "Бронепластина «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ce72c822f0140489d570d9d662c63e7c.png"
+    }
+  },
+  {
+    "id": "ce580b7a234f0f7f4a65db717cee82a2",
+    "name": {
+      "zh-cn": "集成实训缠带",
+      "en-us": "AIC Fieldwork Wraps",
+      "ja-jp": "集成訓練サポーター",
+      "ko-kr": "통합 실전 훈련 붕대",
+      "zh-tw": "集成實訓纏帶",
+      "ru-ru": "Обмотки «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ce580b7a234f0f7f4a65db717cee82a2.png"
+    }
+  },
+  {
+    "id": "cefbf37d93a9022dea6dccfe271adf85",
+    "name": {
+      "zh-cn": "重装信使手套·壹型",
+      "en-us": "Armored MSGR Gloves T1",
+      "ja-jp": "重装トランスポーターグローブⅠ",
+      "ko-kr": "중장갑 전달자 장갑 · I",
+      "zh-tw": "重裝信使手套·I",
+      "ru-ru": "Перчатки гонца-воина К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/cefbf37d93a9022dea6dccfe271adf85.png"
+    }
+  },
+  {
+    "id": "d1f14318cc728a2abc05043ba51626e9",
+    "name": {
+      "zh-cn": "拓荒护甲·叁型",
+      "en-us": "Frontiers Armor T3",
+      "ja-jp": "パイオニア防具Ⅲ",
+      "ko-kr": "개척자 방어구 · III",
+      "zh-tw": "拓荒護甲III",
+      "ru-ru": "Броня «Колонист» К3"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d1f14318cc728a2abc05043ba51626e9.png"
+    }
+  },
+  {
+    "id": "d06f8d45733172a22b42ca07274dc573",
+    "name": {
+      "zh-cn": "蚀电屏蔽扳手",
+      "en-us": "Mordvolt Insulation Wrench",
+      "ja-jp": "蝕電遮断スパナ",
+      "ko-kr": "침식 차단 스패너",
+      "zh-tw": "蝕電絕緣扳手",
+      "ru-ru": "Изолированный ключ «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d06f8d45733172a22b42ca07274dc573.png"
+    }
+  },
+  {
+    "id": "d98ca3da8e483d73baee9066e0e110d3",
+    "name": {
+      "zh-cn": "长息护手",
+      "en-us": "Eternal Xiranite Gloves",
+      "ja-jp": "流転ガントレット",
+      "ko-kr": "식양의 숨결 보호 장갑",
+      "zh-tw": "長息護手",
+      "ru-ru": "Перчатки «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d98ca3da8e483d73baee9066e0e110d3.png"
+    }
+  },
+  {
+    "id": "d171a40aee095601619792514159e54c",
+    "name": {
+      "zh-cn": "长息蓄电核·壹型",
+      "en-us": "Eternal Xiranite Power Core T1",
+      "ja-jp": "流転蓄電装置Ⅰ",
+      "ko-kr": "식양의 숨결 충전 코어 · I",
+      "zh-tw": "長息蓄電核·I",
+      "ru-ru": "Энергетическое ядро «Вечный ксиранит» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d171a40aee095601619792514159e54c.png"
+    }
+  },
+  {
+    "id": "d327a21c904272b416187aea54a0922f",
+    "name": {
+      "zh-cn": "脉冲式护甲板",
+      "en-us": "Pulser Labs Armor Slab",
+      "ja-jp": "パルス式装甲板",
+      "ko-kr": "펄스식 방탄 방어구",
+      "zh-tw": "脈衝式護甲板",
+      "ru-ru": "Бронепластина «Импульс»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d327a21c904272b416187aea54a0922f.png"
+    }
+  },
+  {
+    "id": "d462d7a614142cf74cbef39f8893b7c7",
+    "name": {
+      "zh-cn": "M.I.警用罩衣",
+      "en-us": "MI Security Overalls",
+      "ja-jp": "M.I.警備マント",
+      "ko-kr": "M. I. 경찰용 망토",
+      "zh-tw": "M. I.警用罩衣",
+      "ru-ru": "Комбинезон охраны «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d462d7a614142cf74cbef39f8893b7c7.png"
+    }
+  },
+  {
+    "id": "d821f941461e65f0d26f06b87860f761",
+    "name": {
+      "zh-cn": "拓荒增重手甲",
+      "en-us": "Frontiers HVY Gauntlets",
+      "ja-jp": "パイオニア重量ガントレット",
+      "ko-kr": "개척자 가중 금속 장갑",
+      "zh-tw": "拓荒增重手甲",
+      "ru-ru": "Тяжелые рукавицы «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d821f941461e65f0d26f06b87860f761.png"
+    }
+  },
+  {
+    "id": "d822fff4d300a6350527a615ea8c0ae6",
+    "name": {
+      "zh-cn": "轻超域分析环",
+      "en-us": "Æthertech Analysis Band",
+      "ja-jp": "軽量超域分析バンド",
+      "ko-kr": "경량 초자연 분석 반지",
+      "zh-tw": "輕超域分析環",
+      "ru-ru": "Аналитический обруч «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d822fff4d300a6350527a615ea8c0ae6.png"
+    }
+  },
+  {
+    "id": "d8228dbe762aa8b1585f4df6c735a0d2",
+    "name": {
+      "zh-cn": "阿伯莉手甲",
+      "en-us": "Aburrey Gauntlets",
+      "ja-jp": "アブリーガントレット",
+      "ko-kr": "아부레이 금속 장갑",
+      "zh-tw": "阿伯莉手甲",
+      "ru-ru": "Рукавицы «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d8228dbe762aa8b1585f4df6c735a0d2.png"
+    }
+  },
+  {
+    "id": "d54233b293bb57844a4d2ac101fbbaf3",
+    "name": {
+      "zh-cn": "矿场增压轮·壹型",
+      "en-us": "Miner Turbine T1",
+      "ja-jp": "鉱山過給機Ⅰ",
+      "ko-kr": "광산 과급기 · I",
+      "zh-tw": "礦場增壓輪·I",
+      "ru-ru": "Турбина шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d54233b293bb57844a4d2ac101fbbaf3.png"
+    }
+  },
+  {
+    "id": "d179083ebb7e154eebdadf1661e7c96a",
+    "name": {
+      "zh-cn": "点剑战术手套",
+      "en-us": "Swordmancer TAC Gloves",
+      "ja-jp": "宏山点剣戦闘用グローブ",
+      "ko-kr": "검술사 전술 장갑",
+      "zh-tw": "點劍戰術手套",
+      "ru-ru": "Тактические перчатки «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/d179083ebb7e154eebdadf1661e7c96a.png"
+    }
+  },
+  {
+    "id": "db59d7efecfbc2593e3a24053821aa90",
+    "name": {
+      "zh-cn": "蚀电屏蔽手套",
+      "en-us": "Mordvolt Insulation Gloves",
+      "ja-jp": "蝕電遮断グローブ",
+      "ko-kr": "침식 차단 장갑",
+      "zh-tw": "蝕電絕緣手套",
+      "ru-ru": "Изолированные перчатки «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/db59d7efecfbc2593e3a24053821aa90.png"
+    }
+  },
+  {
+    "id": "dc89952fede0f418bf3e96e2e666fa3b",
+    "name": {
+      "zh-cn": "拓荒减重护手",
+      "en-us": "Frontiers LITE Gloves",
+      "ja-jp": "パイオニア軽量プロテクター",
+      "ko-kr": "개척자 경량 보호 장갑",
+      "zh-tw": "拓荒減重護手",
+      "ru-ru": "Легкие перчатки «Колонист»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/dc89952fede0f418bf3e96e2e666fa3b.png"
+    }
+  },
+  {
+    "id": "de0bd4147b135409762686922466598b",
+    "name": {
+      "zh-cn": "长息手套",
+      "en-us": "Eternal Xiranite Hands",
+      "ja-jp": "流転グローブ",
+      "ko-kr": "식양의 숨결 장갑",
+      "zh-tw": "長息手套",
+      "ru-ru": "Краги «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/de0bd4147b135409762686922466598b.png"
+    }
+  },
+  {
+    "id": "de67d3a07dbc0c5a0a3bd7cefceccd84",
+    "name": {
+      "zh-cn": "集成化手甲",
+      "en-us": "AIC Gauntlets",
+      "ja-jp": "集成ガントレット",
+      "ko-kr": "통합형 금속 장갑",
+      "zh-tw": "整合化手甲",
+      "ru-ru": "Рукавицы АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/de67d3a07dbc0c5a0a3bd7cefceccd84.png"
+    }
+  },
+  {
+    "id": "def508660db7f9d69eceb7404903c5f8",
+    "name": {
+      "zh-cn": "50式应龙重甲·壹型",
+      "en-us": "Type 50 Yinglung Heavy Armor T1",
+      "ja-jp": "50式応龍重防具Ⅰ",
+      "ko-kr": "응룡 50식 중갑 · I",
+      "zh-tw": "50式應龍重甲·I",
+      "ru-ru": "Тяжелая броня «Инлун-50» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/def508660db7f9d69eceb7404903c5f8.png"
+    }
+  },
+  {
+    "id": "df76710170921857367bd1d308f62eb5",
+    "name": {
+      "zh-cn": "动火用手套",
+      "en-us": "Hot Work Gloves",
+      "ja-jp": "火山用グローブ",
+      "ko-kr": "열 작업용 장갑",
+      "zh-tw": "動火用手套",
+      "ru-ru": "Жаропрочные перчатки"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/df76710170921857367bd1d308f62eb5.png"
+    }
+  },
+  {
+    "id": "dfc4de7585db0104596e13a6adb83f8f",
+    "name": {
+      "zh-cn": "清波定位仪·壹型",
+      "en-us": "Qingbo Positioning Kit T1",
+      "ja-jp": "清波探知器具Ⅰ",
+      "ko-kr": "청파 위치 지정기 · I",
+      "zh-tw": "清波定位儀·I",
+      "ru-ru": "Локатор «Циньбо» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/dfc4de7585db0104596e13a6adb83f8f.png"
+    }
+  },
+  {
+    "id": "dfccd840360eb14c6a83dd412ec9eac0",
+    "name": {
+      "zh-cn": "矿场联络仪",
+      "en-us": "Miner Comm",
+      "ja-jp": "鉱山通信機",
+      "ko-kr": "광산 통신기",
+      "zh-tw": "礦場聯絡儀",
+      "ru-ru": "Рация шахтера"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/dfccd840360eb14c6a83dd412ec9eac0.png"
+    }
+  },
+  {
+    "id": "e2f21afacbc8fe4a79f534315b19dc4d",
+    "name": {
+      "zh-cn": "轻超域稳定盘",
+      "en-us": "Æthertech Stabilizer",
+      "ja-jp": "軽量超域安定器",
+      "ko-kr": "경량 초자연 안정판",
+      "zh-tw": "輕超域穩定器",
+      "ru-ru": "Стабилизатор «Эфиртех»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e2f21afacbc8fe4a79f534315b19dc4d.png"
+    }
+  },
+  {
+    "id": "e4bcb3688398d11b37ee2b57091f559a",
+    "name": {
+      "zh-cn": "50式应龙信标",
+      "en-us": "Type 50 Yinglung Beacon",
+      "ja-jp": "50式応龍ビーコン",
+      "ko-kr": "응룡 50식 신호기",
+      "zh-tw": "50式應龍信標",
+      "ru-ru": "Маячок «Инлун-50»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e4bcb3688398d11b37ee2b57091f559a.png"
+    }
+  },
+  {
+    "id": "e7c4e3cfe1b1adc6172ca354b2001574",
+    "name": {
+      "zh-cn": "简易护手",
+      "en-us": "Basic Gloves",
+      "ja-jp": "簡易プロテクター",
+      "ko-kr": "간편 보호 장갑",
+      "zh-tw": "簡易護手",
+      "ru-ru": "Базовые перчатки"
+    },
+    "rarity": "equip_rarity_1",
+    "level": "equip_level_10",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e7c4e3cfe1b1adc6172ca354b2001574.png"
+    }
+  },
+  {
+    "id": "e7d27bd20f32908054b6081c4b7509a6",
+    "name": {
+      "zh-cn": "矿场联络仪·壹型",
+      "en-us": "Miner Comm T1",
+      "ja-jp": "鉱山通信機Ⅰ",
+      "ko-kr": "광산 통신기 · I",
+      "zh-tw": "礦場聯絡儀·I",
+      "ru-ru": "Рация шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e7d27bd20f32908054b6081c4b7509a6.png"
+    }
+  },
+  {
+    "id": "e79a5b314be4100d45a05214b74760e7",
+    "name": {
+      "zh-cn": "阿伯莉照明器",
+      "en-us": "Aburrey Flashlight",
+      "ja-jp": "アブリーライト",
+      "ko-kr": "아부레이 조명 장치",
+      "zh-tw": "阿伯莉照明器",
+      "ru-ru": "Фонарик «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e79a5b314be4100d45a05214b74760e7.png"
+    }
+  },
+  {
+    "id": "e80db017c3490eaa76b5bc8fc51c027c",
+    "name": {
+      "zh-cn": "集成实训火种石",
+      "en-us": "AIC Fieldwork Ember",
+      "ja-jp": "集成訓練火種石",
+      "ko-kr": "통합 실전 훈련 점화석",
+      "zh-tw": "集成實訓火種石",
+      "ru-ru": "Горелка «Полевые работы АПК»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_60",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e80db017c3490eaa76b5bc8fc51c027c.png"
+    }
+  },
+  {
+    "id": "e545ae82eb4b75f87a2f40b50853ad94",
+    "name": {
+      "zh-cn": "涉渊防护服",
+      "en-us": "Rift Trekker Overalls",
+      "ja-jp": "渡淵防護服",
+      "ko-kr": "심연을 건너는 자 방호복",
+      "zh-tw": "涉淵防護服",
+      "ru-ru": "Комбинезон «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e545ae82eb4b75f87a2f40b50853ad94.png"
+    }
+  },
+  {
+    "id": "e6220d8b25bfa93bf752ba8bc1cdf5eb",
+    "name": {
+      "zh-cn": "长息辅助臂",
+      "en-us": "Eternal Xiranite Auxiliary Arm",
+      "ja-jp": "流転ロボットアーム",
+      "ko-kr": "식양의 숨결 보조 어깨",
+      "zh-tw": "長息輔助臂",
+      "ru-ru": "Манипулятор «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e6220d8b25bfa93bf752ba8bc1cdf5eb.png"
+    }
+  },
+  {
+    "id": "e51026f61cbc6eb646119f76dba85ebc",
+    "name": {
+      "zh-cn": "纾难识别牌",
+      "en-us": "Redeemer Tag",
+      "ja-jp": "救国識別札",
+      "ko-kr": "위기 탈출 식별 패널",
+      "zh-tw": "紓難識別證",
+      "ru-ru": "Жетон «Освободитель»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e51026f61cbc6eb646119f76dba85ebc.png"
+    }
+  },
+  {
+    "id": "e1204289eea361e5fad2217ae0f16138",
+    "name": {
+      "zh-cn": "旧锋装甲·壹型",
+      "en-us": "Grizzled Edge Armor T1",
+      "ja-jp": "旧鋒防具Ⅰ",
+      "ko-kr": "고검의 잔향 장갑 · I",
+      "zh-tw": "舊鋒裝甲·I",
+      "ru-ru": "Броня «Потертое лезвие» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/e1204289eea361e5fad2217ae0f16138.png"
+    }
+  },
+  {
+    "id": "eb88e71f226762ecfbe5ce2b64af3e00",
+    "name": {
+      "zh-cn": "测试型重甲",
+      "en-us": "Prototype Heavy Armor",
+      "ja-jp": "試作型重防具",
+      "ko-kr": "시험형 중갑",
+      "zh-tw": "測試型重甲",
+      "ru-ru": "Прототип тяжелой брони"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/eb88e71f226762ecfbe5ce2b64af3e00.png"
+    }
+  },
+  {
+    "id": "ec5a10c35048b464870042b3896f21ef",
+    "name": {
+      "zh-cn": "涉渊裹手",
+      "en-us": "Rift Trekker Wraps",
+      "ja-jp": "渡淵ハンドガード",
+      "ko-kr": "심연을 건너는 자 보호대",
+      "zh-tw": "涉淵裹手",
+      "ru-ru": "Обмотки «Путник разлома»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ec5a10c35048b464870042b3896f21ef.png"
+    }
+  },
+  {
+    "id": "ec387ab900c41880fb5f48973f42b6d2",
+    "name": {
+      "zh-cn": "蚀电防护手套",
+      "en-us": "Mordvolt Resistant Gloves",
+      "ja-jp": "蝕電防護グローブ",
+      "ko-kr": "침식 방호 장갑",
+      "zh-tw": "蝕電防護手套",
+      "ru-ru": "Резистентные перчатки «Мортвольт»"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ec387ab900c41880fb5f48973f42b6d2.png"
+    }
+  },
+  {
+    "id": "ecab2252732613c8f899615f998b3a7b",
+    "name": {
+      "zh-cn": "长息改装护甲",
+      "en-us": "Eternal Xiranite MOD Armor",
+      "ja-jp": "流転改造防具",
+      "ko-kr": "식양의 숨결 개조 방어구",
+      "zh-tw": "長息改裝護甲",
+      "ru-ru": "Улучшенная броня «Вечный ксиранит»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ecab2252732613c8f899615f998b3a7b.png"
+    }
+  },
+  {
+    "id": "ecc3cdca6bd801bf92b3807e0b75a6b4",
+    "name": {
+      "zh-cn": "矿场压缩核·壹型",
+      "en-us": "Miner Compression Core T1",
+      "ja-jp": "鉱山圧縮装置Ⅰ",
+      "ko-kr": "광산 압축 장치 · I",
+      "zh-tw": "礦場壓縮核·I",
+      "ru-ru": "Ядро компрессии шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ecc3cdca6bd801bf92b3807e0b75a6b4.png"
+    }
+  },
+  {
+    "id": "ece8818e524c92a1a0219dfa2331aab5",
+    "name": {
+      "zh-cn": "矿场传动轮",
+      "en-us": "Miner Drive Wheel",
+      "ja-jp": "鉱山伝動装置",
+      "ko-kr": "광산 전동기",
+      "zh-tw": "礦場傳動輪",
+      "ru-ru": "Двигатель шахтера"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ece8818e524c92a1a0219dfa2331aab5.png"
+    }
+  },
+  {
+    "id": "ee6cb390816c645fc30067df4598b8ba",
+    "name": {
+      "zh-cn": "矿场护甲·壹型",
+      "en-us": "Miner Armor T1",
+      "ja-jp": "鉱山防具Ⅰ",
+      "ko-kr": "광산 방어구 · I",
+      "zh-tw": "礦場護甲·I",
+      "ru-ru": "Броня шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ee6cb390816c645fc30067df4598b8ba.png"
+    }
+  },
+  {
+    "id": "ee8aca0460a402f6ab4ac753b66e4144",
+    "name": {
+      "zh-cn": "矿场护手",
+      "en-us": "Miner Fists",
+      "ja-jp": "鉱山プロテクター",
+      "ko-kr": "광산 보호 장갑",
+      "zh-tw": "礦場護手",
+      "ru-ru": "Защита рук шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ee8aca0460a402f6ab4ac753b66e4144.png"
+    }
+  },
+  {
+    "id": "ee43c73854d2a524d89711848f0d97db",
+    "name": {
+      "zh-cn": "矿场轻甲",
+      "en-us": "Miner Vest",
+      "ja-jp": "鉱山軽防具",
+      "ko-kr": "광산 경갑",
+      "zh-tw": "礦場輕甲",
+      "ru-ru": "Жилет шахтера"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ee43c73854d2a524d89711848f0d97db.png"
+    }
+  },
+  {
+    "id": "ef777031cb76e6270de5b8dbde6cdb60",
+    "name": {
+      "zh-cn": "集成化轻甲片",
+      "en-us": "AIC Light Plate",
+      "ja-jp": "集成軽量防護板",
+      "ko-kr": "통합형 경갑판",
+      "zh-tw": "整合化輕甲片",
+      "ru-ru": "Легкая пластина АПК"
+    },
+    "rarity": "equip_rarity_2",
+    "level": "equip_level_28",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ef777031cb76e6270de5b8dbde6cdb60.png"
+    }
+  },
+  {
+    "id": "efb2df5ef7639bfb42daccee1e871952",
+    "name": {
+      "zh-cn": "巡行信使夹克·壹型",
+      "en-us": "Roving MSGR Jacket T1",
+      "ja-jp": "遍歴トランスポータージャケットⅠ",
+      "ko-kr": "순행 전달자 재킷 · I",
+      "zh-tw": "巡行信使夾克·I",
+      "ru-ru": "Куртка гонца-странника К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/efb2df5ef7639bfb42daccee1e871952.png"
+    }
+  },
+  {
+    "id": "f000ea5acd9c45c9706f9b25e009c325",
+    "name": {
+      "zh-cn": "生物辅助胸甲",
+      "en-us": "LYNX Cuirass",
+      "ja-jp": "生物補助ベスト",
+      "ko-kr": "생체 보조 흉갑",
+      "zh-tw": "生物輔助胸甲",
+      "ru-ru": "Бронежилет «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f000ea5acd9c45c9706f9b25e009c325.png"
+    }
+  },
+  {
+    "id": "f5c1633f796dd42484cd73aace2a2218",
+    "name": {
+      "zh-cn": "碾骨小雕像",
+      "en-us": "Bonekrusha Figurine",
+      "ja-jp": "骨砕の小像",
+      "ko-kr": "본 크러셔 조각상",
+      "zh-tw": "碾骨小雕像",
+      "ru-ru": "Костоломская фигурка"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f5c1633f796dd42484cd73aace2a2218.png"
+    }
+  },
+  {
+    "id": "f5fe39b3dec2a45ab1493f45b5af0387",
+    "name": {
+      "zh-cn": "阿伯莉侦听芯片·壹型",
+      "en-us": "Aburrey Auditory Chip T1",
+      "ja-jp": "アブリー聴覚チップⅠ",
+      "ko-kr": "아부레이 도청 칩 · I",
+      "zh-tw": "阿伯莉偵聽晶片·I",
+      "ru-ru": "Слуховой чип «Эберрей» К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f5fe39b3dec2a45ab1493f45b5af0387.png"
+    }
+  },
+  {
+    "id": "f6dada77f00f178f4f29bee5ac4fd785",
+    "name": {
+      "zh-cn": "沉水手套",
+      "en-us": "Deepsink Gloves",
+      "ja-jp": "沈水グローブ",
+      "ko-kr": "잠수 장갑",
+      "zh-tw": "沉水手套",
+      "ru-ru": "Перчатки «Глубокое погружение»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f6dada77f00f178f4f29bee5ac4fd785.png"
+    }
+  },
+  {
+    "id": "f6e03945d37448b03cb63270b929a9b2",
+    "name": {
+      "zh-cn": "生物辅助手甲",
+      "en-us": "LYNX Gauntlets",
+      "ja-jp": "生物補助手袋",
+      "ko-kr": "생체 보조 금속 장갑",
+      "zh-tw": "生物輔助手甲",
+      "ru-ru": "Рукавицы «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f6e03945d37448b03cb63270b929a9b2.png"
+    }
+  },
+  {
+    "id": "f7ec108561b4b1f6d2404a8a541bd3b3",
+    "name": {
+      "zh-cn": "生物辅助护盾针",
+      "en-us": "LYNX Aegis Injector",
+      "ja-jp": "生物補助修理針",
+      "ko-kr": "생체 보조 보호 주사기",
+      "zh-tw": "生物輔助護盾針",
+      "ru-ru": "Щитовой инъектор «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f7ec108561b4b1f6d2404a8a541bd3b3.png"
+    }
+  },
+  {
+    "id": "f23d669bbdf3cbbb5b0a862880afef15",
+    "name": {
+      "zh-cn": "点剑短刃",
+      "en-us": "Swordmancer Dagger",
+      "ja-jp": "宏山点剣短剣",
+      "ko-kr": "검술사 단검",
+      "zh-tw": "點劍短刃",
+      "ru-ru": "Кинжал «Мастер меча»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f23d669bbdf3cbbb5b0a862880afef15.png"
+    }
+  },
+  {
+    "id": "f268fb7e29d3303baadb5791789e6e0e",
+    "name": {
+      "zh-cn": "动火用辅助骨骼",
+      "en-us": "Hot Work Exo-Rig",
+      "ja-jp": "火山用補助スーツ",
+      "ko-kr": "열 작업용 보조 골격",
+      "zh-tw": "動火用輔助骨骼",
+      "ru-ru": "Экзопанцирь «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f268fb7e29d3303baadb5791789e6e0e.png"
+    }
+  },
+  {
+    "id": "f380b9047d37700771cc8ee896f2bf75",
+    "name": {
+      "zh-cn": "矿场护手·壹型",
+      "en-us": "Miner Fists T1",
+      "ja-jp": "鉱山プロテクターⅠ",
+      "ko-kr": "광산 보호 장갑 · I",
+      "zh-tw": "礦場護手·I",
+      "ru-ru": "Защита рук шахтера К1"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f380b9047d37700771cc8ee896f2bf75.png"
+    }
+  },
+  {
+    "id": "f515a9548952db38177ec33048ef0561",
+    "name": {
+      "zh-cn": "矿场增压轮",
+      "en-us": "Miner Turbine",
+      "ja-jp": "鉱山過給機",
+      "ko-kr": "광산 과급기",
+      "zh-tw": "礦場增壓輪",
+      "ru-ru": "Турбина шахтера"
+    },
+    "rarity": "equip_rarity_3",
+    "level": "equip_level_36",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f515a9548952db38177ec33048ef0561.png"
+    }
+  },
+  {
+    "id": "f2606e7879e7a9163d23d61ed6627b95",
+    "name": {
+      "zh-cn": "M.I.警用手环",
+      "en-us": "MI Security Hands PPE",
+      "ja-jp": "M.I.警備ブレスレット",
+      "ko-kr": "M. I. 경찰용 장갑(팔찌)",
+      "zh-tw": "M. I.警用手環",
+      "ru-ru": "Прочное СИЗ для рук «Мьешко»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f2606e7879e7a9163d23d61ed6627b95.png"
+    }
+  },
+  {
+    "id": "f9596e228e266acba5474e879a634bda",
+    "name": {
+      "zh-cn": "碾骨面具",
+      "en-us": "Bonekrusha Mask",
+      "ja-jp": "骨砕のマスク",
+      "ko-kr": "본 크러셔 마스크",
+      "zh-tw": "碾骨面具",
+      "ru-ru": "Костоломская маска"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/f9596e228e266acba5474e879a634bda.png"
+    }
+  },
+  {
+    "id": "facc3121dbd94acbcd3a07835cdce9c2",
+    "name": {
+      "zh-cn": "清波重甲",
+      "en-us": "Qingbo Heavy Armor",
+      "ja-jp": "清波重防具",
+      "ko-kr": "청파 중갑",
+      "zh-tw": "清波重甲",
+      "ru-ru": "Тяжелая броня «Циньбо»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/facc3121dbd94acbcd3a07835cdce9c2.png"
+    }
+  },
+  {
+    "id": "fb3ddda9bcf8eaf194e3081612e0039b",
+    "name": {
+      "zh-cn": "动火用护手",
+      "en-us": "Hot Work Hands PPE",
+      "ja-jp": "火山用プロテクター",
+      "ko-kr": "열 작업용 보호 장갑",
+      "zh-tw": "動火用護手",
+      "ru-ru": "СИЗ для рук «Термоудар»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/fb3ddda9bcf8eaf194e3081612e0039b.png"
+    }
+  },
+  {
+    "id": "fc85b224e6e88ab733f1e24dbc68def2",
+    "name": {
+      "zh-cn": "阿伯莉轻甲",
+      "en-us": "Aburrey Light Armor",
+      "ja-jp": "アブリー軽防具",
+      "ko-kr": "아부레이 경갑",
+      "zh-tw": "阿伯莉輕甲",
+      "ru-ru": "Легкая броня «Эберрей»"
+    },
+    "rarity": "equip_rarity_4",
+    "level": "equip_level_50",
+    "type": {
+      "key": "equip_type_body",
+      "name": {
+        "zh-cn": "护甲",
+        "en-us": "Armor",
+        "ja-jp": "胴",
+        "ko-kr": "방어구",
+        "zh-tw": "護甲",
+        "ru-ru": "Броня"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/fc85b224e6e88ab733f1e24dbc68def2.png"
+    }
+  },
+  {
+    "id": "fe639e91c2a24cb0e6ba7c9955d05700",
+    "name": {
+      "zh-cn": "生物辅助臂甲",
+      "en-us": "LYNX Gloves",
+      "ja-jp": "生物補助グローブ",
+      "ko-kr": "생체 보조 장갑(팔목)",
+      "zh-tw": "生物輔助臂甲",
+      "ru-ru": "Перчатки «Рысь»"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_hand",
+      "name": {
+        "zh-cn": "护手",
+        "en-us": "Gloves",
+        "ja-jp": "腕",
+        "ko-kr": "보호 장갑",
+        "zh-tw": "護手",
+        "ru-ru": "Перчатки"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/fe639e91c2a24cb0e6ba7c9955d05700.png"
+    }
+  },
+  {
+    "id": "ff25cc99aad5bb940c25e7ab8104d46b",
+    "name": {
+      "zh-cn": "50式应龙短刃·壹型",
+      "en-us": "Type 50 Yinglung Knife T1",
+      "ja-jp": "50式応龍短剣Ⅰ",
+      "ko-kr": "응룡 50식 단검 · I",
+      "zh-tw": "50式應龍短刃·I",
+      "ru-ru": "Нож «Инлун-50» К1"
+    },
+    "rarity": "equip_rarity_5",
+    "level": "equip_level_70",
+    "type": {
+      "key": "equip_type_edc",
+      "name": {
+        "zh-cn": "配件",
+        "en-us": "Kit",
+        "ja-jp": "アクセサリー",
+        "ko-kr": "부품",
+        "zh-tw": "配件",
+        "ru-ru": "Амуниция"
+      }
+    },
+    "assets": {
+      "icon": "endfield/images/equipment/icon/ff25cc99aad5bb940c25e7ab8104d46b.png"
+    }
+  }
+]
